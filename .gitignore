@@ -1,0 +1,28 @@
+# Java / Maven
+target/
+*.jar
+*.war
+*.class
+.idea/
+*.iml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Raw test images (keep these in S3, not Git)
+dataset/*.jpg
+dataset/*.jpeg
+dataset/*.png
+
+# Credentials & Secrets
+.env
+*.pem
+*credentials*
+aws_config*
+
+# OS
+.DS_Store
+Thumbs.db
