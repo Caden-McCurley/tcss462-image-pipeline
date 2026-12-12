@@ -26,3 +26,7 @@ aws_config*
 # OS
 .DS_Store
 Thumbs.db
+/.metadata/
+*.prefs
+java_template/.classpath
+java_template/.project
