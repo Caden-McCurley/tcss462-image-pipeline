@@ -1,0 +1,10 @@
+subset,state,tier,term,df,F_stat,p_value,partial_eta_sq
+all_4_archs_fleet,cold,large,Arch (main),"3, 387",554.176,1.1709992693840332e-139,0.8112
+all_4_archs_fleet,cold,large,CPU (main),"1, 387",481.198,6.830166734880433e-70,0.5542
+all_4_archs_fleet,cold,large,Arch x CPU (interaction),"3, 387",6.758,0.0001879210474037108,0.0498
+all_4_archs_fleet,warm,large,Arch (main),"3, 379",24403.859,0.0,0.9948
+all_4_archs_fleet,warm,large,CPU (main),"1, 379",10658.886,1.3967986768121807e-279,0.9657
+all_4_archs_fleet,warm,large,Arch x CPU (interaction),"3, 379",1232.642,4.624950405934794e-195,0.907
+3_archs_matched_graviton3,warm,large,Arch (main),"2, 281",22451.294,1.0433891551716e-310,0.9938
+3_archs_matched_graviton3,warm,large,CPU (main),"1, 281",10534.496,8.761668922043107e-225,0.974
+3_archs_matched_graviton3,warm,large,Arch x CPU (interaction),"2, 281",236.503,5.91576941719434e-61,0.6273

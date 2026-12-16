@@ -1,0 +1,17 @@
+timestamp_utc,run_id,arch,cpu,state,tier,image_bytes,iteration,status,num_invocations,cold_steps,all_cold,any_cold,total_rtt_ms,total_aws_duration_ms,total_aws_billed_ms,total_aws_init_ms,max_mem_mb,total_network_overhead_ms,total_saaf_runtime_ms,total_download_ms,total_process_ms,total_upload_ms,total_tmp_cache_hits
+2026-12-14T23:04:36.654744+00:00,isolation_x86_warm_small_1_1075fc,isolation,x86,warm,small,459776,1,success,3,0,0,0,1724.87,1470.41,1472.0,0.0,213,252.87,1463,311,755,387,0
+2026-12-14T23:04:47.160429+00:00,isolation_arm_warm_small_1_44c261,isolation,arm,warm,small,459776,1,success,3,0,0,0,1433.25,1201.2,1202.0,0.0,217,231.25,1195,287,504,394,0
+2026-12-14T23:04:53.011108+00:00,switchboard_3call_s3_x86_warm_small_1_258c1d,switchboard_3call_s3,x86,warm,small,459776,1,success,3,0,0,0,1612.99,1393.69,1396.0,0.0,216,216.99,1387,269,699,408,0
+2026-12-14T23:04:58.323010+00:00,switchboard_3call_s3_arm_warm_small_1_65bed4,switchboard_3call_s3,arm,warm,small,459776,1,success,3,0,0,0,1304.5,1066.6,1068.0,0.0,220,236.5,1060,192,508,351,0
+2026-12-14T23:05:01.193692+00:00,switchboard_1call_s3_x86_warm_small_1_8e52b0,switchboard_1call_s3,x86,warm,small,459776,1,success,1,0,0,0,1419.96,1345.59,1346.0,0.0,217,73.96,1344,247,694,399,0
+2026-12-14T23:05:03.573390+00:00,switchboard_1call_s3_arm_warm_small_1_1d3326,switchboard_1call_s3,arm,warm,small,459776,1,success,1,0,0,0,1135.03,1058.67,1059.0,0.0,221,76.03,1057,205,502,347,0
+2026-12-14T23:05:06.202494+00:00,switchboard_1call_tmp_x86_warm_small_1_6332ef,switchboard_1call_tmp,x86,warm,small,459776,1,success,1,0,0,0,1222.93,1147.66,1148.0,0.0,217,74.93,1146,113,694,336,3
+2026-12-14T23:05:08.381659+00:00,switchboard_1call_tmp_arm_warm_small_1_2dae7b,switchboard_1call_tmp,arm,warm,small,459776,1,success,1,0,0,0,1006.29,930.42,931.0,0.0,221,75.29,928,79,541,306,3
+2026-12-14T23:05:21.235497+00:00,isolation_x86_cold_small_1_ad467b,isolation,x86,cold,small,459776,1,success,3,3,1,1,9538.08,7659.19,8718.0,1056.53,204,820.08,7539,1823,903,562,0
+2026-12-14T23:05:34.078520+00:00,isolation_arm_cold_small_1_0f0680,isolation,arm,cold,small,459776,1,success,3,3,1,1,9811.05,7912.63,9034.0,1120.03,206,777.05,7771,1936,781,578,0
+2026-12-14T23:05:40.165315+00:00,switchboard_3call_s3_x86_cold_small_1_47fea4,switchboard_3call_s3,x86,cold,small,459776,1,success,3,1,0,1,4324.44,3554.97,3899.0,342.86,215,425.44,3512,818,813,470,0
+2026-12-14T23:05:45.963922+00:00,switchboard_3call_s3_arm_cold_small_1_e5010f,switchboard_3call_s3,arm,cold,small,459776,1,success,3,1,0,1,3969.87,3238.77,3564.0,323.63,220,405.87,3199,742,631,444,0
+2026-12-14T23:05:51.944764+00:00,switchboard_1call_s3_x86_cold_small_1_ae9248,switchboard_1call_s3,x86,cold,small,459776,1,success,1,1,1,1,4167.98,3405.09,3758.0,352.45,215,409.98,3367,717,768,482,0
+2026-12-14T23:05:57.351362+00:00,switchboard_1call_s3_arm_cold_small_1_dc238d,switchboard_1call_s3,arm,cold,small,459776,1,success,1,1,1,1,3655.22,3059.36,3371.0,310.97,219,284.22,3016,676,605,459,0
+2026-12-14T23:06:03.484764+00:00,switchboard_1call_tmp_x86_cold_small_1_663bda,switchboard_1call_tmp,x86,cold,small,459776,1,success,1,1,1,1,4305.33,3700.7,4080.0,379.05,215,225.33,3634,848,831,413,2
+2026-12-14T23:06:09.031938+00:00,switchboard_1call_tmp_arm_cold_small_1_ec091f,switchboard_1call_tmp,arm,cold,small,459776,1,success,1,1,1,1,3688.51,3120.45,3445.0,324.02,220,243.51,3077,700,613,359,2

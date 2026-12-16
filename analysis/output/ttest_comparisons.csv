@@ -1,0 +1,211 @@
+comparison_type,context,metric,group_a,group_b,n_a,n_b,mean_a,mean_b,diff_b_minus_a,pct_change_a_to_b,t_stat,p_value,p_formatted,significant_05
+Arch: Cold-Start Amortization,warm | small | x86,total_rtt_ms,isolation,switchboard_3call_s3,50,50,1603.73,1652.36,48.63,3.03,-7.1657,1.482021616405709e-10,< 0.0001,True
+Arch: Cold-Start Amortization,warm | small | x86,total_aws_billed_ms,isolation,switchboard_3call_s3,50,50,1374.84,1430.26,55.42,4.03,-8.7479,6.653046985756667e-14,< 0.0001,True
+Arch: 3-Call vs 1-Call Overhead,warm | small | x86,total_rtt_ms,switchboard_3call_s3,switchboard_1call_s3,50,50,1652.36,1418.42,-233.94,-14.16,45.8013,2.719578313451667e-53,< 0.0001,True
+Arch: 3-Call vs 1-Call Overhead,warm | small | x86,total_aws_billed_ms,switchboard_3call_s3,switchboard_1call_s3,50,50,1430.26,1344.24,-86.02,-6.01,18.1541,2.747890570374694e-28,< 0.0001,True
+Arch: S3 vs /tmp I/O,warm | small | x86,total_rtt_ms,switchboard_1call_s3,switchboard_1call_tmp,50,50,1418.42,1252.4,-166.02,-11.7,62.124,2.2075344383886484e-76,< 0.0001,True
+Arch: S3 vs /tmp I/O,warm | small | x86,total_aws_billed_ms,switchboard_1call_s3,switchboard_1call_tmp,50,50,1344.24,1176.1,-168.14,-12.51,68.356,5.598407480403893e-76,< 0.0001,True
+Arch: Isolation vs Best Consolidated,warm | small | x86,total_rtt_ms,isolation,switchboard_1call_tmp,50,50,1603.73,1252.4,-351.33,-21.91,67.4698,1.0079344940214049e-57,< 0.0001,True
+Arch: Isolation vs Best Consolidated,warm | small | x86,total_aws_billed_ms,isolation,switchboard_1call_tmp,50,50,1374.84,1176.1,-198.74,-14.46,40.7947,5.876477883913982e-44,< 0.0001,True
+Arch: Cold-Start Amortization,warm | small | arm,total_rtt_ms,isolation,switchboard_3call_s3,50,50,1317.49,1318.33,0.85,0.06,-0.0914,0.9273906522477537,0.9274,False
+Arch: Cold-Start Amortization,warm | small | arm,total_aws_billed_ms,isolation,switchboard_3call_s3,50,50,1096.16,1096.58,0.42,0.04,-0.0458,0.9635895749094509,0.9636,False
+Arch: 3-Call vs 1-Call Overhead,warm | small | arm,total_rtt_ms,switchboard_3call_s3,switchboard_1call_s3,50,50,1318.33,1517.74,199.41,15.13,-26.9319,2.9604196047486088e-36,< 0.0001,True
+Arch: 3-Call vs 1-Call Overhead,warm | small | arm,total_aws_billed_ms,switchboard_3call_s3,switchboard_1call_s3,50,50,1096.58,1442.64,346.06,31.56,-46.3712,6.084966579111945e-49,< 0.0001,True
+Arch: S3 vs /tmp I/O,warm | small | arm,total_rtt_ms,switchboard_1call_s3,switchboard_1call_tmp,50,50,1517.74,973.63,-544.11,-35.85,102.4228,7.191608258009803e-85,< 0.0001,True
+Arch: S3 vs /tmp I/O,warm | small | arm,total_aws_billed_ms,switchboard_1call_s3,switchboard_1call_tmp,50,50,1442.64,896.44,-546.2,-37.86,105.7513,4.161133331734087e-83,< 0.0001,True
+Arch: Isolation vs Best Consolidated,warm | small | arm,total_rtt_ms,isolation,switchboard_1call_tmp,50,50,1317.49,973.63,-343.86,-26.1,44.6682,1.395814230572003e-63,< 0.0001,True
+Arch: Isolation vs Best Consolidated,warm | small | arm,total_aws_billed_ms,isolation,switchboard_1call_tmp,50,50,1096.16,896.44,-199.72,-18.22,26.8847,1.8288185822931172e-45,< 0.0001,True
+Arch: Cold-Start Amortization,warm | medium | x86,total_rtt_ms,isolation,switchboard_3call_s3,50,50,6880.72,6900.77,20.04,0.29,-2.2779,0.024911842856099094,0.0249,True
+Arch: Cold-Start Amortization,warm | medium | x86,total_aws_billed_ms,isolation,switchboard_3call_s3,50,50,6653.7,6677.78,24.08,0.36,-2.6806,0.00863136638629292,0.0086,True
+Arch: 3-Call vs 1-Call Overhead,warm | medium | x86,total_rtt_ms,switchboard_3call_s3,switchboard_1call_s3,50,50,6900.77,6533.3,-367.46,-5.32,47.6208,2.2992948609465737e-67,< 0.0001,True
+Arch: 3-Call vs 1-Call Overhead,warm | medium | x86,total_aws_billed_ms,switchboard_3call_s3,switchboard_1call_s3,50,50,6677.78,6457.58,-220.2,-3.3,28.3707,1.4774669404280693e-47,< 0.0001,True
+Arch: S3 vs /tmp I/O,warm | medium | x86,total_rtt_ms,switchboard_1call_s3,switchboard_1call_tmp,50,50,6533.3,3717.64,-2815.66,-43.1,526.756,3.235173093007133e-128,< 0.0001,True
+Arch: S3 vs /tmp I/O,warm | medium | x86,total_aws_billed_ms,switchboard_1call_s3,switchboard_1call_tmp,50,50,6457.58,3643.64,-2813.94,-43.58,528.2402,2.6318203925718213e-128,< 0.0001,True
+Arch: Isolation vs Best Consolidated,warm | medium | x86,total_rtt_ms,isolation,switchboard_1call_tmp,50,50,6880.72,3717.64,-3163.08,-45.97,464.0494,1.1152928160743401e-110,< 0.0001,True
+Arch: Isolation vs Best Consolidated,warm | medium | x86,total_aws_billed_ms,isolation,switchboard_1call_tmp,50,50,6653.7,3643.64,-3010.06,-45.24,430.7483,1.4949429749469906e-107,< 0.0001,True
+Arch: Cold-Start Amortization,warm | medium | arm,total_rtt_ms,isolation,switchboard_3call_s3,50,50,5644.31,5640.28,-4.02,-0.07,0.1532,0.8785329757450141,0.8785,False
+Arch: Cold-Start Amortization,warm | medium | arm,total_aws_billed_ms,isolation,switchboard_3call_s3,50,50,5420.6,5413.02,-7.58,-0.14,0.301,0.76402394173412,0.7640,False
+Arch: 3-Call vs 1-Call Overhead,warm | medium | arm,total_rtt_ms,switchboard_3call_s3,switchboard_1call_s3,50,50,5640.28,6472.43,832.15,14.75,-39.9846,4.606114586410297e-48,< 0.0001,True
+Arch: 3-Call vs 1-Call Overhead,warm | medium | arm,total_aws_billed_ms,switchboard_3call_s3,switchboard_1call_s3,50,50,5413.02,6397.24,984.22,18.18,-49.9281,2.184070732320281e-55,< 0.0001,True
+Arch: S3 vs /tmp I/O,warm | medium | arm,total_rtt_ms,switchboard_1call_s3,switchboard_1call_tmp,50,50,6472.43,3021.86,-3450.57,-53.31,129.6199,3.579912303391765e-74,< 0.0001,True
+Arch: S3 vs /tmp I/O,warm | medium | arm,total_aws_billed_ms,switchboard_1call_s3,switchboard_1call_tmp,50,50,6397.24,2946.18,-3451.06,-53.95,130.1302,3.0480237916572372e-74,< 0.0001,True
+Arch: Isolation vs Best Consolidated,warm | medium | arm,total_rtt_ms,isolation,switchboard_1call_tmp,50,50,5644.31,3021.86,-2622.44,-46.46,84.4386,3.261185091424564e-86,< 0.0001,True
+Arch: Isolation vs Best Consolidated,warm | medium | arm,total_aws_billed_ms,isolation,switchboard_1call_tmp,50,50,5420.6,2946.18,-2474.42,-45.65,80.3343,7.552168788323543e-84,< 0.0001,True
+Arch: Cold-Start Amortization,warm | large | x86,total_rtt_ms,isolation,switchboard_3call_s3,50,50,15791.67,16150.92,359.25,2.27,-16.4052,2.1382873846896278e-28,< 0.0001,True
+Arch: Cold-Start Amortization,warm | large | x86,total_aws_billed_ms,isolation,switchboard_3call_s3,50,50,15562.08,15924.36,362.28,2.33,-16.59,1.2352739808803624e-28,< 0.0001,True
+Arch: 3-Call vs 1-Call Overhead,warm | large | x86,total_rtt_ms,switchboard_3call_s3,switchboard_1call_s3,50,50,16150.92,15420.5,-730.42,-4.52,36.8378,4.073991858906988e-47,< 0.0001,True
+Arch: 3-Call vs 1-Call Overhead,warm | large | x86,total_aws_billed_ms,switchboard_3call_s3,switchboard_1call_s3,50,50,15924.36,15343.18,-581.18,-3.65,29.2693,1.1550387751578347e-40,< 0.0001,True
+Arch: S3 vs /tmp I/O,warm | large | x86,total_rtt_ms,switchboard_1call_s3,switchboard_1call_tmp,50,44,15420.5,9255.46,-6165.04,-39.98,621.1364,3.8136518789621964e-153,< 0.0001,True
+Arch: S3 vs /tmp I/O,warm | large | x86,total_aws_billed_ms,switchboard_1call_s3,switchboard_1call_tmp,50,44,15343.18,9172.98,-6170.2,-40.21,672.8729,5.444196855681672e-132,< 0.0001,True
+Arch: Isolation vs Best Consolidated,warm | large | x86,total_rtt_ms,isolation,switchboard_1call_tmp,50,44,15791.67,9255.46,-6536.21,-41.39,480.68,1.5663352357013313e-119,< 0.0001,True
+Arch: Isolation vs Best Consolidated,warm | large | x86,total_aws_billed_ms,isolation,switchboard_1call_tmp,50,44,15562.08,9172.98,-6389.1,-41.06,494.8796,4.02679679295956e-107,< 0.0001,True
+Arch: Cold-Start Amortization,warm | large | arm,total_rtt_ms,isolation,switchboard_3call_s3,49,50,12833.08,12903.06,69.98,0.55,-1.2144,0.22756568702038252,0.2276,False
+Arch: Cold-Start Amortization,warm | large | arm,total_aws_billed_ms,isolation,switchboard_3call_s3,49,50,12609.12,12678.98,69.86,0.55,-1.2145,0.22751274963573906,0.2275,False
+Arch: 3-Call vs 1-Call Overhead,warm | large | arm,total_rtt_ms,switchboard_3call_s3,switchboard_1call_s3,50,50,12903.06,15236.08,2333.02,18.08,-53.5407,3.291420799549883e-50,< 0.0001,True
+Arch: 3-Call vs 1-Call Overhead,warm | large | arm,total_aws_billed_ms,switchboard_3call_s3,switchboard_1call_s3,50,50,12678.98,15157.84,2478.86,19.55,-56.9512,8.274292122285013e-52,< 0.0001,True
+Arch: S3 vs /tmp I/O,warm | large | arm,total_rtt_ms,switchboard_1call_s3,switchboard_1call_tmp,50,44,15236.08,7377.65,-7858.43,-51.58,148.5971,5.22212317254643e-65,< 0.0001,True
+Arch: S3 vs /tmp I/O,warm | large | arm,total_aws_billed_ms,switchboard_1call_s3,switchboard_1call_tmp,50,44,15157.84,7300.14,-7857.7,-51.84,148.2208,5.067070495621819e-65,< 0.0001,True
+Arch: Isolation vs Best Consolidated,warm | large | arm,total_rtt_ms,isolation,switchboard_1call_tmp,49,44,12833.08,7377.65,-5455.43,-42.51,83.9955,7.14185933955854e-82,< 0.0001,True
+Arch: Isolation vs Best Consolidated,warm | large | arm,total_aws_billed_ms,isolation,switchboard_1call_tmp,49,44,12609.12,7300.14,-5308.99,-42.1,81.6823,9.369459826396457e-81,< 0.0001,True
+Arch: Cold-Start Amortization,cold | small | x86,total_rtt_ms,isolation,switchboard_3call_s3,50,50,9601.7,4315.79,-5285.91,-55.05,118.6018,9.496308037278286e-93,< 0.0001,True
+Arch: Cold-Start Amortization,cold | small | x86,total_aws_billed_ms,isolation,switchboard_3call_s3,50,50,8621.72,3938.18,-4683.54,-54.32,106.7391,2.3758768151615903e-89,< 0.0001,True
+Arch: 3-Call vs 1-Call Overhead,cold | small | x86,total_rtt_ms,switchboard_3call_s3,switchboard_1call_s3,50,50,4315.79,4122.66,-193.13,-4.47,4.3059,4.640274679773441e-05,< 0.0001,True
+Arch: 3-Call vs 1-Call Overhead,cold | small | x86,total_aws_billed_ms,switchboard_3call_s3,switchboard_1call_s3,50,50,3938.18,3924.26,-13.92,-0.35,0.3115,0.7562529540066877,0.7563,False
+Arch: S3 vs /tmp I/O,cold | small | x86,total_rtt_ms,switchboard_1call_s3,switchboard_1call_tmp,50,50,4122.66,3995.99,-126.67,-3.07,2.7542,0.0071942004107784065,0.0072,True
+Arch: S3 vs /tmp I/O,cold | small | x86,total_aws_billed_ms,switchboard_1call_s3,switchboard_1call_tmp,50,50,3924.26,3792.42,-131.84,-3.36,2.8804,0.005032422709560682,0.0050,True
+Arch: Isolation vs Best Consolidated,cold | small | x86,total_rtt_ms,isolation,switchboard_1call_tmp,50,50,9601.7,3995.99,-5605.71,-58.38,122.6208,7.733992669884278e-98,< 0.0001,True
+Arch: Isolation vs Best Consolidated,cold | small | x86,total_aws_billed_ms,isolation,switchboard_1call_tmp,50,50,8621.72,3792.42,-4829.3,-56.01,107.3728,4.166695525520706e-93,< 0.0001,True
+Arch: Cold-Start Amortization,cold | small | arm,total_rtt_ms,isolation,switchboard_3call_s3,48,50,8056.59,3657.76,-4398.83,-54.6,37.6386,3.431359817255218e-55,< 0.0001,True
+Arch: Cold-Start Amortization,cold | small | arm,total_aws_billed_ms,isolation,switchboard_3call_s3,48,50,7396.1,3279.16,-4116.94,-55.66,34.1433,4.542212897310896e-51,< 0.0001,True
+Arch: 3-Call vs 1-Call Overhead,cold | small | arm,total_rtt_ms,switchboard_3call_s3,switchboard_1call_s3,50,50,3657.76,3508.46,-149.3,-4.08,1.5344,0.12815368023458093,0.1282,False
+Arch: 3-Call vs 1-Call Overhead,cold | small | arm,total_aws_billed_ms,switchboard_3call_s3,switchboard_1call_s3,50,50,3279.16,3326.18,47.02,1.43,-0.4831,0.6301109785688831,0.6301,False
+Arch: S3 vs /tmp I/O,cold | small | arm,total_rtt_ms,switchboard_1call_s3,switchboard_1call_tmp,50,50,3508.46,3516.44,7.98,0.23,-0.0855,0.9320518144838429,0.9321,False
+Arch: S3 vs /tmp I/O,cold | small | arm,total_aws_billed_ms,switchboard_1call_s3,switchboard_1call_tmp,50,50,3326.18,3325.38,-0.8,-0.02,0.0086,0.9931793409639305,0.9932,False
+Arch: Isolation vs Best Consolidated,cold | small | arm,total_rtt_ms,isolation,switchboard_1call_tmp,48,50,8056.59,3516.44,-4540.14,-56.35,39.9494,2.074709121233996e-55,< 0.0001,True
+Arch: Isolation vs Best Consolidated,cold | small | arm,total_aws_billed_ms,isolation,switchboard_1call_tmp,48,50,7396.1,3325.38,-4070.72,-55.04,34.6795,6.925310633852523e-50,< 0.0001,True
+Arch: Cold-Start Amortization,cold | medium | x86,total_rtt_ms,isolation,switchboard_3call_s3,50,50,14796.61,9689.05,-5107.56,-34.52,92.0882,1.4866798131276584e-87,< 0.0001,True
+Arch: Cold-Start Amortization,cold | medium | x86,total_aws_billed_ms,isolation,switchboard_3call_s3,50,50,14239.36,9364.22,-4875.14,-34.24,89.9423,2.6862996909107593e-88,< 0.0001,True
+Arch: 3-Call vs 1-Call Overhead,cold | medium | x86,total_rtt_ms,switchboard_3call_s3,switchboard_1call_s3,50,50,9689.05,9896.39,207.33,2.14,-1.8872,0.06418899161138154,0.0642,False
+Arch: 3-Call vs 1-Call Overhead,cold | medium | x86,total_aws_billed_ms,switchboard_3call_s3,switchboard_1call_s3,50,50,9364.22,9687.9,323.68,3.46,-2.9339,0.004803038672307525,0.0048,True
+Arch: S3 vs /tmp I/O,cold | medium | x86,total_rtt_ms,switchboard_1call_s3,switchboard_1call_tmp,50,50,9896.39,7882.99,-2013.39,-20.34,18.197,7.550527396431886e-26,< 0.0001,True
+Arch: S3 vs /tmp I/O,cold | medium | x86,total_aws_billed_ms,switchboard_1call_s3,switchboard_1call_tmp,50,50,9687.9,7692.72,-1995.18,-20.59,17.9682,1.49175464279694e-25,< 0.0001,True
+Arch: Isolation vs Best Consolidated,cold | medium | x86,total_rtt_ms,isolation,switchboard_1call_tmp,50,50,14796.61,7882.99,-6913.61,-46.72,121.2892,2.879591561820034e-101,< 0.0001,True
+Arch: Isolation vs Best Consolidated,cold | medium | x86,total_aws_billed_ms,isolation,switchboard_1call_tmp,50,50,14239.36,7692.72,-6546.64,-45.98,117.6448,1.738785059652702e-101,< 0.0001,True
+Arch: Cold-Start Amortization,cold | medium | arm,total_rtt_ms,isolation,switchboard_3call_s3,47,50,12650.39,7944.41,-4705.98,-37.2,23.8476,8.222898286207313e-42,< 0.0001,True
+Arch: Cold-Start Amortization,cold | medium | arm,total_aws_billed_ms,isolation,switchboard_3call_s3,47,50,12092.06,7626.74,-4465.32,-36.93,22.7337,3.704209416375947e-40,< 0.0001,True
+Arch: 3-Call vs 1-Call Overhead,cold | medium | arm,total_rtt_ms,switchboard_3call_s3,switchboard_1call_s3,50,50,7944.41,8324.2,379.79,4.78,-1.8286,0.07053935957249988,0.0705,False
+Arch: 3-Call vs 1-Call Overhead,cold | medium | arm,total_aws_billed_ms,switchboard_3call_s3,switchboard_1call_s3,50,50,7626.74,8141.62,514.88,6.75,-2.4695,0.015288038251517809,0.0153,True
+Arch: S3 vs /tmp I/O,cold | medium | arm,total_rtt_ms,switchboard_1call_s3,switchboard_1call_tmp,50,50,8324.2,6880.23,-1443.97,-17.35,7.2739,1.0683201928688937e-10,< 0.0001,True
+Arch: S3 vs /tmp I/O,cold | medium | arm,total_aws_billed_ms,switchboard_1call_s3,switchboard_1call_tmp,50,50,8141.62,6687.1,-1454.52,-17.87,7.3081,9.239429308818516e-11,< 0.0001,True
+Arch: Isolation vs Best Consolidated,cold | medium | arm,total_rtt_ms,isolation,switchboard_1call_tmp,47,50,12650.39,6880.23,-5770.16,-45.61,30.7486,2.3983155328106196e-50,< 0.0001,True
+Arch: Isolation vs Best Consolidated,cold | medium | arm,total_aws_billed_ms,isolation,switchboard_1call_tmp,47,50,12092.06,6687.1,-5404.96,-44.7,29.0064,2.770857910385396e-48,< 0.0001,True
+Arch: Cold-Start Amortization,cold | large | x86,total_rtt_ms,isolation,switchboard_3call_s3,50,50,24261.7,18774.63,-5487.08,-22.62,63.8561,1.4769141696220861e-80,< 0.0001,True
+Arch: Cold-Start Amortization,cold | large | x86,total_aws_billed_ms,isolation,switchboard_3call_s3,50,50,23670.42,18448.86,-5221.56,-22.06,61.8335,7.802911031969987e-79,< 0.0001,True
+Arch: 3-Call vs 1-Call Overhead,cold | large | x86,total_rtt_ms,switchboard_3call_s3,switchboard_1call_s3,50,50,18774.63,19372.09,597.46,3.18,-3.7117,0.00041980130340924074,0.0004,True
+Arch: 3-Call vs 1-Call Overhead,cold | large | x86,total_aws_billed_ms,switchboard_3call_s3,switchboard_1call_s3,50,50,18448.86,19184.96,736.1,3.99,-4.5704,2.152723137750088e-05,< 0.0001,True
+Arch: S3 vs /tmp I/O,cold | large | x86,total_rtt_ms,switchboard_1call_s3,switchboard_1call_tmp,50,50,19372.09,15365.89,-4006.2,-20.68,25.4075,8.618155187208644e-35,< 0.0001,True
+Arch: S3 vs /tmp I/O,cold | large | x86,total_aws_billed_ms,switchboard_1call_s3,switchboard_1call_tmp,50,50,19184.96,15141.64,-4043.32,-21.08,25.6034,5.94658628991332e-35,< 0.0001,True
+Arch: Isolation vs Best Consolidated,cold | large | x86,total_rtt_ms,isolation,switchboard_1call_tmp,50,50,24261.7,15365.89,-8895.82,-36.67,111.7623,3.8008627775277395e-105,< 0.0001,True
+Arch: Isolation vs Best Consolidated,cold | large | x86,total_aws_billed_ms,isolation,switchboard_1call_tmp,50,50,23670.42,15141.64,-8528.78,-36.03,108.9323,5.1563157045387075e-104,< 0.0001,True
+Arch: Cold-Start Amortization,cold | large | arm,total_rtt_ms,isolation,switchboard_3call_s3,45,50,20562.72,15032.58,-5530.14,-26.89,17.0701,2.2827754774868293e-30,< 0.0001,True
+Arch: Cold-Start Amortization,cold | large | arm,total_aws_billed_ms,isolation,switchboard_3call_s3,45,50,20045.8,14701.56,-5344.24,-26.66,16.4914,2.4908271091171743e-29,< 0.0001,True
+Arch: 3-Call vs 1-Call Overhead,cold | large | arm,total_rtt_ms,switchboard_3call_s3,switchboard_1call_s3,50,50,15032.58,16410.8,1378.23,9.17,-2.9327,0.004380628844321516,0.0044,True
+Arch: 3-Call vs 1-Call Overhead,cold | large | arm,total_aws_billed_ms,switchboard_3call_s3,switchboard_1call_s3,50,50,14701.56,16229.2,1527.64,10.39,-3.2505,0.001687493690775933,0.0017,True
+Arch: S3 vs /tmp I/O,cold | large | arm,total_rtt_ms,switchboard_1call_s3,switchboard_1call_tmp,50,50,16410.8,13197.73,-3213.07,-19.58,7.3675,3.842917158011666e-10,< 0.0001,True
+Arch: S3 vs /tmp I/O,cold | large | arm,total_aws_billed_ms,switchboard_1call_s3,switchboard_1call_tmp,50,50,16229.2,13016.28,-3212.92,-19.8,7.3588,3.988684216026288e-10,< 0.0001,True
+Arch: Isolation vs Best Consolidated,cold | large | arm,total_rtt_ms,isolation,switchboard_1call_tmp,45,50,20562.72,13197.73,-7364.99,-35.82,27.0213,2.1365555406697555e-43,< 0.0001,True
+Arch: Isolation vs Best Consolidated,cold | large | arm,total_aws_billed_ms,isolation,switchboard_1call_tmp,45,50,20045.8,13016.28,-7029.52,-35.07,25.7067,1.0511688089996916e-41,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),warm | small | isolation,total_rtt_ms,x86,arm,50,50,1603.73,1317.49,-286.24,-17.85,36.2017,7.333098404580315e-57,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),warm | small | isolation,total_aws_billed_ms,x86,arm,50,50,1374.84,1096.16,-278.68,-20.27,37.1421,9.812275503608784e-58,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),warm | small | isolation,total_process_ms,x86,arm,50,50,709.82,526.68,-183.14,-25.8,35.126,1.9324170911573564e-44,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),warm | small | switchboard_3call_s3,total_rtt_ms,x86,arm,50,50,1652.36,1318.33,-334.03,-20.22,40.0952,2.7288737065021987e-57,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),warm | small | switchboard_3call_s3,total_aws_billed_ms,x86,arm,50,50,1430.26,1096.58,-333.68,-23.33,40.452,2.5340767611801447e-55,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),warm | small | switchboard_3call_s3,total_process_ms,x86,arm,50,50,742.92,521.32,-221.6,-29.83,50.228,1.9484860691104182e-57,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),warm | small | switchboard_1call_s3,total_rtt_ms,x86,arm,50,50,1418.42,1517.74,99.32,7.0,-29.2795,5.25333140497939e-49,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),warm | small | switchboard_1call_s3,total_aws_billed_ms,x86,arm,50,50,1344.24,1442.64,98.4,7.32,-30.9576,1.4923376065625762e-51,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),warm | small | switchboard_1call_s3,total_process_ms,x86,arm,50,50,698.32,750.7,52.38,7.5,-68.8661,4.311058994302643e-68,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),warm | small | switchboard_1call_tmp,total_rtt_ms,x86,arm,50,50,1252.4,973.63,-278.77,-22.26,57.0734,1.7185208739425365e-54,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),warm | small | switchboard_1call_tmp,total_aws_billed_ms,x86,arm,50,50,1176.1,896.44,-279.66,-23.78,58.7957,4.126552486352558e-53,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),warm | small | switchboard_1call_tmp,total_process_ms,x86,arm,50,50,720.56,508.3,-212.26,-29.46,55.9221,1.2428700993153306e-46,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),warm | medium | isolation,total_rtt_ms,x86,arm,50,50,6880.72,5644.31,-1236.42,-17.97,64.8644,3.303781116829057e-58,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),warm | medium | isolation,total_aws_billed_ms,x86,arm,50,50,6653.7,5420.6,-1233.1,-18.53,65.4846,2.8411566394309667e-59,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),warm | medium | isolation,total_process_ms,x86,arm,50,50,1168.98,839.28,-329.7,-28.2,39.6379,1.6443620473602658e-40,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),warm | medium | switchboard_3call_s3,total_rtt_ms,x86,arm,50,50,6900.77,5640.28,-1260.48,-18.27,62.7798,1.8890191784149227e-55,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),warm | medium | switchboard_3call_s3,total_aws_billed_ms,x86,arm,50,50,6677.78,5413.02,-1264.76,-18.94,66.6472,4.620027560951895e-58,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),warm | medium | switchboard_3call_s3,total_process_ms,x86,arm,50,50,1258.14,881.24,-376.9,-29.96,49.2895,3.07712122306882e-45,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),warm | medium | switchboard_1call_s3,total_rtt_ms,x86,arm,50,50,6533.3,6472.43,-60.87,-0.93,6.4327,8.666205443062125e-09,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),warm | medium | switchboard_1call_s3,total_aws_billed_ms,x86,arm,50,50,6457.58,6397.24,-60.34,-0.93,6.4065,9.67229340107642e-09,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),warm | medium | switchboard_1call_s3,total_process_ms,x86,arm,50,50,1193.64,1280.6,86.96,7.29,-62.1433,2.532385694486014e-53,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),warm | medium | switchboard_1call_tmp,total_rtt_ms,x86,arm,50,50,3717.64,3021.86,-695.78,-18.72,27.3396,1.1771036669110647e-31,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),warm | medium | switchboard_1call_tmp,total_aws_billed_ms,x86,arm,50,50,3643.64,2946.18,-697.46,-19.14,27.5055,8.865737092940144e-32,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),warm | medium | switchboard_1call_tmp,total_process_ms,x86,arm,50,50,1189.28,823.38,-365.9,-30.77,40.59,6.658749950294136e-45,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),warm | large | isolation,total_rtt_ms,x86,arm,50,49,15791.67,12833.08,-2958.59,-18.74,71.4325,7.6119145647885e-58,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),warm | large | isolation,total_aws_billed_ms,x86,arm,50,49,15562.08,12609.12,-2952.96,-18.98,71.4763,9.924251663762766e-58,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),warm | large | isolation,total_process_ms,x86,arm,50,49,3131.52,2291.06,-840.46,-26.84,39.019,2.5798088848138535e-38,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),warm | large | switchboard_3call_s3,total_rtt_ms,x86,arm,50,50,16150.92,12903.06,-3247.86,-20.11,71.1372,1.9438521605730237e-64,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),warm | large | switchboard_3call_s3,total_aws_billed_ms,x86,arm,50,50,15924.36,12678.98,-3245.38,-20.38,71.1847,1.5815832819055417e-64,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),warm | large | switchboard_3call_s3,total_process_ms,x86,arm,50,50,3215.7,2281.16,-934.54,-29.06,41.3027,5.978276507348103e-43,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),warm | large | switchboard_1call_s3,total_rtt_ms,x86,arm,50,50,15420.5,15236.08,-184.42,-1.2,12.8055,7.892655678806072e-22,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),warm | large | switchboard_1call_s3,total_aws_billed_ms,x86,arm,50,50,15343.18,15157.84,-185.34,-1.21,12.7822,9.235002226441623e-22,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),warm | large | switchboard_1call_s3,total_process_ms,x86,arm,50,50,3063.7,3278.26,214.56,7.0,-61.0778,1.2146173470759463e-65,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),warm | large | switchboard_1call_tmp,total_rtt_ms,x86,arm,44,44,9255.46,7377.65,-1877.81,-20.29,36.2202,2.284828376313915e-34,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),warm | large | switchboard_1call_tmp,total_aws_billed_ms,x86,arm,44,44,9172.98,7300.14,-1872.84,-20.42,36.1483,4.5302083295203185e-34,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),warm | large | switchboard_1call_tmp,total_process_ms,x86,arm,44,44,3240.98,2291.43,-949.55,-29.3,43.8228,1.9036541934683e-37,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),cold | small | isolation,total_rtt_ms,x86,arm,50,48,9601.7,8056.59,-1545.12,-16.09,15.1047,2.0846008272996304e-22,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),cold | small | isolation,total_aws_billed_ms,x86,arm,50,48,8621.72,7396.1,-1225.62,-14.22,11.5583,6.531848880521815e-17,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),cold | small | isolation,total_process_ms,x86,arm,50,48,880.42,665.1,-215.32,-24.46,15.8187,5.176220108307938e-24,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),cold | small | switchboard_3call_s3,total_rtt_ms,x86,arm,50,50,4315.79,3657.76,-658.04,-15.25,9.1421,5.46676134026749e-13,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),cold | small | switchboard_3call_s3,total_aws_billed_ms,x86,arm,50,50,3938.18,3279.16,-659.02,-16.73,9.1211,6.242166239559363e-13,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),cold | small | switchboard_3call_s3,total_process_ms,x86,arm,50,50,784.04,590.74,-193.3,-24.65,13.9252,3.323259889374892e-22,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),cold | small | switchboard_1call_s3,total_rtt_ms,x86,arm,50,50,4122.66,3508.46,-614.2,-14.9,7.7393,3.388656949125452e-11,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),cold | small | switchboard_1call_s3,total_aws_billed_ms,x86,arm,50,50,3924.26,3326.18,-598.08,-15.24,7.5649,7.220937585509369e-11,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),cold | small | switchboard_1call_s3,total_process_ms,x86,arm,50,50,798.02,597.14,-200.88,-25.17,14.3069,3.9323869284657616e-20,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),cold | small | switchboard_1call_tmp,total_rtt_ms,x86,arm,50,50,3995.99,3516.44,-479.55,-12.0,7.1159,1.0998962669518939e-09,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),cold | small | switchboard_1call_tmp,total_aws_billed_ms,x86,arm,50,50,3792.42,3325.38,-467.04,-12.32,6.9183,2.5421016184967414e-09,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),cold | small | switchboard_1call_tmp,total_process_ms,x86,arm,50,50,791.68,632.6,-159.08,-20.09,10.0887,4.780493590608362e-14,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),cold | medium | isolation,total_rtt_ms,x86,arm,50,47,14796.61,12650.39,-2146.22,-14.5,14.445,1.743258880169022e-20,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),cold | medium | isolation,total_aws_billed_ms,x86,arm,50,47,14239.36,12092.06,-2147.3,-15.08,14.6358,1.1904636921612953e-20,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),cold | medium | isolation,total_process_ms,x86,arm,50,47,1434.28,1051.26,-383.02,-26.71,18.9093,3.354458960490479e-25,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),cold | medium | switchboard_3call_s3,total_rtt_ms,x86,arm,50,50,9689.05,7944.41,-1744.64,-18.01,12.3544,2.3456657392453518e-17,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),cold | medium | switchboard_3call_s3,total_aws_billed_ms,x86,arm,50,50,9364.22,7626.74,-1737.48,-18.55,12.2881,2.862193535392872e-17,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),cold | medium | switchboard_3call_s3,total_process_ms,x86,arm,50,50,1341.94,1008.7,-333.24,-24.83,13.648,6.024434476346944e-19,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),cold | medium | switchboard_1call_s3,total_rtt_ms,x86,arm,50,50,9896.39,8324.2,-1572.19,-15.89,8.3724,9.158326978019726e-13,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),cold | medium | switchboard_1call_s3,total_aws_billed_ms,x86,arm,50,50,9687.9,8141.62,-1546.28,-15.96,8.1896,2.169741179551267e-12,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),cold | medium | switchboard_1call_s3,total_process_ms,x86,arm,50,50,1332.02,1007.46,-324.56,-24.37,16.2676,5.913555789669923e-22,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),cold | medium | switchboard_1call_tmp,total_rtt_ms,x86,arm,50,50,7882.99,6880.23,-1002.76,-12.72,7.8331,1.419738276947632e-10,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),cold | medium | switchboard_1call_tmp,total_aws_billed_ms,x86,arm,50,50,7692.72,6687.1,-1005.62,-13.07,7.8784,1.19038117073086e-10,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),cold | medium | switchboard_1call_tmp,total_process_ms,x86,arm,50,50,1336.92,1054.24,-282.68,-21.14,9.717,2.529627647237649e-13,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),cold | large | isolation,total_rtt_ms,x86,arm,50,45,24261.7,20562.72,-3698.99,-15.25,16.5484,6.369637618790113e-22,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),cold | large | isolation,total_aws_billed_ms,x86,arm,50,45,23670.42,20045.8,-3624.62,-15.31,16.1738,2.0741177273085563e-21,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),cold | large | isolation,total_process_ms,x86,arm,50,45,3431.62,2743.22,-688.4,-20.06,9.6534,3.098738268646173e-13,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),cold | large | switchboard_3call_s3,total_rtt_ms,x86,arm,50,50,18774.63,15032.58,-3742.05,-19.93,14.9833,2.969907782736269e-21,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),cold | large | switchboard_3call_s3,total_aws_billed_ms,x86,arm,50,50,18448.86,14701.56,-3747.3,-20.31,15.0586,2.4156298666565718e-21,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),cold | large | switchboard_3call_s3,total_process_ms,x86,arm,50,50,3384.76,2524.72,-860.04,-25.41,14.6974,9.742937076431948e-21,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),cold | large | switchboard_1call_s3,total_rtt_ms,x86,arm,50,50,19372.09,16410.8,-2961.29,-15.29,6.8962,3.2863529381927504e-09,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),cold | large | switchboard_1call_s3,total_aws_billed_ms,x86,arm,50,50,19184.96,16229.2,-2955.76,-15.41,6.8742,3.5815055628731453e-09,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),cold | large | switchboard_1call_s3,total_process_ms,x86,arm,50,50,3331.64,2639.98,-691.66,-20.76,8.9096,2.3324617381328624e-12,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),cold | large | switchboard_1call_tmp,total_rtt_ms,x86,arm,50,50,15365.89,13197.73,-2168.16,-14.11,12.382,3.50104947272543e-18,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),cold | large | switchboard_1call_tmp,total_aws_billed_ms,x86,arm,50,50,15141.64,13016.28,-2125.36,-14.04,12.1334,8.503939106669518e-18,< 0.0001,True
+CPU: x86 vs ARM (Fleet Overall),cold | large | switchboard_1call_tmp,total_process_ms,x86,arm,50,50,3382.28,2626.32,-755.96,-22.35,14.2155,6.064002592390628e-20,< 0.0001,True
+CPU: Xeon 2.50GHz vs Specific Graviton Gen,cold | small | switchboard_1call_s3,total_rtt_ms,Xeon @ 2.50GHz,Graviton2 (0xd0c),47,4,4095.55,4389.84,294.29,7.19,-5.197,0.0005528587287089078,0.0006,True
+CPU: Xeon 2.50GHz vs Specific Graviton Gen,cold | small | switchboard_1call_s3,total_rtt_ms,Xeon @ 2.50GHz,Graviton3 (0xd40),47,33,4095.55,3672.65,-422.91,-10.33,8.453,1.2805964520515418e-12,< 0.0001,True
+CPU: Xeon 2.50GHz vs Specific Graviton Gen,cold | small | switchboard_1call_s3,total_rtt_ms,Xeon @ 2.50GHz,Graviton4 (0xd4f),47,13,4095.55,2820.48,-1275.07,-31.13,18.9565,6.787276847780722e-16,< 0.0001,True
+CPU: Xeon 2.50GHz vs Specific Graviton Gen,cold | small | switchboard_1call_tmp,total_rtt_ms,Xeon @ 2.50GHz,Graviton2 (0xd0c),47,7,3966.97,4264.17,297.2,7.49,-5.1546,0.0009201583475602997,0.0009,True
+CPU: Xeon 2.50GHz vs Specific Graviton Gen,cold | small | switchboard_1call_tmp,total_rtt_ms,Xeon @ 2.50GHz,Graviton3 (0xd40),47,35,3966.97,3550.08,-416.88,-10.51,15.7873,3.014372997688297e-26,< 0.0001,True
+CPU: Xeon 2.50GHz vs Specific Graviton Gen,cold | small | switchboard_1call_tmp,total_rtt_ms,Xeon @ 2.50GHz,Graviton4 (0xd4f),47,8,3966.97,2715.02,-1251.95,-31.56,52.5771,2.2061548534349503e-43,< 0.0001,True
+CPU: Xeon 2.50GHz vs Specific Graviton Gen,cold | medium | switchboard_1call_s3,total_rtt_ms,Xeon @ 2.50GHz,Graviton2 (0xd0c),50,3,9896.39,10613.9,717.51,7.25,-5.5812,4.237989605871795e-05,< 0.0001,True
+CPU: Xeon 2.50GHz vs Specific Graviton Gen,cold | medium | switchboard_1call_s3,total_rtt_ms,Xeon @ 2.50GHz,Graviton3 (0xd40),50,39,9896.39,8524.25,-1372.13,-13.86,9.4423,5.8625904515408374e-15,< 0.0001,True
+CPU: Xeon 2.50GHz vs Specific Graviton Gen,cold | medium | switchboard_1call_s3,total_rtt_ms,Xeon @ 2.50GHz,Graviton4 (0xd4f),50,8,9896.39,6490.3,-3406.08,-34.42,29.721,8.412245465514116e-36,< 0.0001,True
+CPU: Xeon 2.50GHz vs Specific Graviton Gen,cold | medium | switchboard_1call_tmp,total_rtt_ms,Xeon @ 2.50GHz,Graviton2 (0xd0c),47,9,7832.12,8141.78,309.67,3.95,-6.427,5.9521971517070305e-05,< 0.0001,True
+CPU: Xeon 2.50GHz vs Specific Graviton Gen,cold | medium | switchboard_1call_tmp,total_rtt_ms,Xeon @ 2.50GHz,Graviton3 (0xd40),47,31,7832.12,6987.4,-844.72,-10.79,25.7529,1.40374538362131e-31,< 0.0001,True
+CPU: Xeon 2.50GHz vs Specific Graviton Gen,cold | medium | switchboard_1call_tmp,total_rtt_ms,Xeon @ 2.50GHz,Graviton4 (0xd4f),47,10,7832.12,5412.61,-2419.51,-30.89,40.2439,4.959175182470664e-13,< 0.0001,True
+CPU: Xeon 2.50GHz vs Specific Graviton Gen,cold | large | switchboard_1call_s3,total_rtt_ms,Xeon @ 2.50GHz,Graviton2 (0xd0c),44,9,19420.48,21053.24,1632.76,8.41,-3.065,0.012215711547576204,0.0122,True
+CPU: Xeon 2.50GHz vs Specific Graviton Gen,cold | large | switchboard_1call_s3,total_rtt_ms,Xeon @ 2.50GHz,Graviton3 (0xd40),44,30,19420.48,16416.01,-3004.47,-15.47,12.7521,7.783012779663795e-20,< 0.0001,True
+CPU: Xeon 2.50GHz vs Specific Graviton Gen,cold | large | switchboard_1call_s3,total_rtt_ms,Xeon @ 2.50GHz,Graviton4 (0xd4f),44,11,19420.48,12598.24,-6822.25,-35.13,31.7612,1.7626174303052986e-30,< 0.0001,True
+CPU: Xeon 2.50GHz vs Specific Graviton Gen,cold | large | switchboard_1call_tmp,total_rtt_ms,Xeon @ 2.50GHz,Graviton2 (0xd0c),46,4,15257.4,15514.63,257.23,1.69,-3.2928,0.03774940408576073,0.0377,True
+CPU: Xeon 2.50GHz vs Specific Graviton Gen,cold | large | switchboard_1call_tmp,total_rtt_ms,Xeon @ 2.50GHz,Graviton3 (0xd40),46,40,15257.4,13348.22,-1909.19,-12.51,31.5643,5.317654867875853e-34,< 0.0001,True
+CPU: Xeon 2.50GHz vs Specific Graviton Gen,cold | large | switchboard_1call_tmp,total_rtt_ms,Xeon @ 2.50GHz,Graviton4 (0xd4f),46,6,15257.4,10649.9,-4607.51,-30.2,26.1136,1.1773409661148802e-06,< 0.0001,True
+State: Warm vs Cold,small | isolation | x86,total_rtt_ms,warm,cold,50,50,1603.73,9601.7,7997.98,498.71,-208.6161,5.161743167521578e-76,< 0.0001,True
+State: Warm vs Cold,small | isolation | arm,total_rtt_ms,warm,cold,50,48,1317.49,8056.59,6739.1,511.51,-70.8134,9.785301338538647e-50,< 0.0001,True
+State: Warm vs Cold,small | switchboard_3call_s3 | x86,total_rtt_ms,warm,cold,50,50,1652.36,4315.79,2663.43,161.19,-112.2907,1.3139396338293059e-64,< 0.0001,True
+State: Warm vs Cold,small | switchboard_3call_s3 | arm,total_rtt_ms,warm,cold,50,50,1318.33,3657.76,2339.42,177.45,-34.1686,2.461820044263832e-36,< 0.0001,True
+State: Warm vs Cold,small | switchboard_1call_s3 | x86,total_rtt_ms,warm,cold,50,50,1418.42,4122.66,2704.24,190.65,-70.4077,3.870743979871556e-51,< 0.0001,True
+State: Warm vs Cold,small | switchboard_1call_s3 | arm,total_rtt_ms,warm,cold,50,50,1517.74,3508.46,1990.72,131.16,-28.6307,2.595646640600864e-32,< 0.0001,True
+State: Warm vs Cold,small | switchboard_1call_tmp | x86,total_rtt_ms,warm,cold,50,50,1252.4,3995.99,2743.59,219.07,-107.8425,2.689650169874305e-60,< 0.0001,True
+State: Warm vs Cold,small | switchboard_1call_tmp | arm,total_rtt_ms,warm,cold,50,50,973.63,3516.44,2542.82,261.17,-40.6228,1.0684498090386508e-39,< 0.0001,True
+State: Warm vs Cold,medium | isolation | x86,total_rtt_ms,warm,cold,50,50,6880.72,14796.61,7915.88,115.04,-170.3447,7.692447144505993e-72,< 0.0001,True
+State: Warm vs Cold,medium | isolation | arm,total_rtt_ms,warm,cold,50,47,5644.31,12650.39,7006.08,124.13,-49.198,2.1288558733121056e-42,< 0.0001,True
+State: Warm vs Cold,medium | switchboard_3call_s3 | x86,total_rtt_ms,warm,cold,50,50,6900.77,9689.05,2788.28,40.41,-88.4295,5.500745886072833e-59,< 0.0001,True
+State: Warm vs Cold,medium | switchboard_3call_s3 | arm,total_rtt_ms,warm,cold,50,50,5640.28,7944.41,2304.13,40.85,-16.5636,3.832096065110991e-22,< 0.0001,True
+State: Warm vs Cold,medium | switchboard_1call_s3 | x86,total_rtt_ms,warm,cold,50,50,6533.3,9896.39,3363.08,51.48,-31.8713,1.6256409194432915e-34,< 0.0001,True
+State: Warm vs Cold,medium | switchboard_1call_s3 | arm,total_rtt_ms,warm,cold,50,50,6472.43,8324.2,1851.77,28.61,-11.8995,4.230731086277037e-16,< 0.0001,True
+State: Warm vs Cold,medium | switchboard_1call_tmp | x86,total_rtt_ms,warm,cold,50,50,3717.64,7882.99,4165.35,112.04,-123.5762,2.8102726809894653e-63,< 0.0001,True
+State: Warm vs Cold,medium | switchboard_1call_tmp | arm,total_rtt_ms,warm,cold,50,50,3021.86,6880.23,3858.37,127.68,-30.5989,2.0654535602076895e-35,< 0.0001,True
+State: Warm vs Cold,large | isolation | x86,total_rtt_ms,warm,cold,50,50,15791.67,24261.7,8470.03,53.64,-146.5673,1.1401252228399248e-71,< 0.0001,True
+State: Warm vs Cold,large | isolation | arm,total_rtt_ms,warm,cold,49,45,12833.08,20562.72,7729.63,60.23,-35.1567,2.2672870742874688e-35,< 0.0001,True
+State: Warm vs Cold,large | switchboard_3call_s3 | x86,total_rtt_ms,warm,cold,50,50,16150.92,18774.63,2623.71,16.24,-39.0094,1.4814150637981156e-42,< 0.0001,True
+State: Warm vs Cold,large | switchboard_3call_s3 | arm,total_rtt_ms,warm,cold,50,50,12903.06,15032.58,2129.52,16.5,-8.6985,1.0256603025740661e-11,< 0.0001,True
+State: Warm vs Cold,large | switchboard_1call_s3 | x86,total_rtt_ms,warm,cold,50,50,15420.5,19372.09,3951.59,25.63,-26.7759,4.912849695404788e-31,< 0.0001,True
+State: Warm vs Cold,large | switchboard_1call_s3 | arm,total_rtt_ms,warm,cold,50,50,15236.08,16410.8,1174.72,7.71,-2.9112,0.005400792761816188,0.0054,True
+State: Warm vs Cold,large | switchboard_1call_tmp | x86,total_rtt_ms,warm,cold,44,50,9255.46,15365.89,6110.43,66.02,-108.3439,6.680723083168288e-61,< 0.0001,True
+State: Warm vs Cold,large | switchboard_1call_tmp | arm,total_rtt_ms,warm,cold,44,50,7377.65,13197.73,5820.08,78.89,-33.508,8.645954380888532e-40,< 0.0001,True

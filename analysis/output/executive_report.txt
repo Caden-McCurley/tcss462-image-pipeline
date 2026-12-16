@@ -1,0 +1,79 @@
+========================================================================
+TCSS 462 SERVERLESS IMAGE PIPELINE — EXECUTIVE STATISTICAL REPORT
+========================================================================
+Total pipelines recorded: 2400 | Clean pure-state pipelines analyzed: 2377
+Excluded: 12 /tmp disk-full errors + 11 impure state runs
+
+--- 1. LARGE TIER (12.95 MiB) PERFORMANCE & COST SUMMARY ---
+state                  arch cpu  n_clean  mean_rtt_ms  sd_rtt_ms  cv_rtt_pct  mean_billed_ms  mean_init_ms  mean_hidden_overhead_ms  total_usd_per_1m  savings_vs_iso_x86_pct
+ warm             isolation x86       50     15791.67      88.19        0.56        15562.08          0.00                    13.01            535.54                    0.00
+ warm             isolation arm       49     12833.08     276.47        2.15        12609.12          0.00                    11.57            353.04                   34.08
+ warm  switchboard_3call_s3 x86       50     16150.92     127.28        0.79        15924.36          0.00                    12.91            547.61                   -2.25
+ warm  switchboard_3call_s3 arm       50     12903.06     296.69        2.30        12678.98          0.00                    10.57            354.91                   33.73
+ warm  switchboard_1call_s3 x86       50     15420.50      58.81        0.38        15343.18          0.00                     3.92            527.84                    1.44
+ warm  switchboard_1call_s3 arm       50     15236.08      83.14        0.55        15157.84          0.00                     4.03            420.61                   21.46
+ warm switchboard_1call_tmp x86       44      9255.46      35.94        0.39         9172.98          0.00                     4.18            310.97                   41.93
+ warm switchboard_1call_tmp arm       44      7377.65     342.01        4.64         7300.14          0.00                     3.89            199.87                   62.68
+ cold             isolation x86       50     24261.70     399.00        1.64        23670.42       1032.12                  4428.11            805.82                    0.00
+ cold             isolation arm       45     20562.72    1450.89        7.06        20045.80        934.13                  3941.07            551.36                   31.58
+ cold  switchboard_3call_s3 x86       50     18774.63     458.24        2.44        18448.86        351.54                  1471.18            631.76                   21.60
+ cold  switchboard_3call_s3 arm       50     15032.58    1705.50       11.35        14701.56        295.62                  1270.47            408.84                   49.26
+ cold  switchboard_1call_s3 x86       50     19372.09    1041.89        5.38        19184.96        349.58                  1462.84            655.90                   18.60
+ cold  switchboard_1call_s3 arm       50     16410.80    2852.05       17.38        16229.20        314.63                  1321.51            449.18                   44.26
+ cold switchboard_1call_tmp x86       50     15365.89     396.95        2.58        15141.64        342.28                  1446.76            510.32                   36.67
+ cold switchboard_1call_tmp arm       50     13197.73    1172.83        8.89        13016.28        318.76                  1345.39            352.70                   56.23
+
+--- 2. KEY WELCH'S T-TESTS (LARGE TIER, TOTAL RTT) ---
+                           comparison_type                              context              group_a               group_b   mean_a   mean_b  pct_change_a_to_b    t_stat p_formatted  significant_05
+             Arch: Cold-Start Amortization                   warm | large | x86            isolation  switchboard_3call_s3 15791.67 16150.92               2.27  -16.4052    < 0.0001            True
+           Arch: 3-Call vs 1-Call Overhead                   warm | large | x86 switchboard_3call_s3  switchboard_1call_s3 16150.92 15420.50              -4.52   36.8378    < 0.0001            True
+                      Arch: S3 vs /tmp I/O                   warm | large | x86 switchboard_1call_s3 switchboard_1call_tmp 15420.50  9255.46             -39.98  621.1364    < 0.0001            True
+      Arch: Isolation vs Best Consolidated                   warm | large | x86            isolation switchboard_1call_tmp 15791.67  9255.46             -41.39  480.6800    < 0.0001            True
+             Arch: Cold-Start Amortization                   warm | large | arm            isolation  switchboard_3call_s3 12833.08 12903.06               0.55   -1.2144      0.2276           False
+           Arch: 3-Call vs 1-Call Overhead                   warm | large | arm switchboard_3call_s3  switchboard_1call_s3 12903.06 15236.08              18.08  -53.5407    < 0.0001            True
+                      Arch: S3 vs /tmp I/O                   warm | large | arm switchboard_1call_s3 switchboard_1call_tmp 15236.08  7377.65             -51.58  148.5971    < 0.0001            True
+      Arch: Isolation vs Best Consolidated                   warm | large | arm            isolation switchboard_1call_tmp 12833.08  7377.65             -42.51   83.9955    < 0.0001            True
+             Arch: Cold-Start Amortization                   cold | large | x86            isolation  switchboard_3call_s3 24261.70 18774.63             -22.62   63.8561    < 0.0001            True
+           Arch: 3-Call vs 1-Call Overhead                   cold | large | x86 switchboard_3call_s3  switchboard_1call_s3 18774.63 19372.09               3.18   -3.7117      0.0004            True
+                      Arch: S3 vs /tmp I/O                   cold | large | x86 switchboard_1call_s3 switchboard_1call_tmp 19372.09 15365.89             -20.68   25.4075    < 0.0001            True
+      Arch: Isolation vs Best Consolidated                   cold | large | x86            isolation switchboard_1call_tmp 24261.70 15365.89             -36.67  111.7623    < 0.0001            True
+             Arch: Cold-Start Amortization                   cold | large | arm            isolation  switchboard_3call_s3 20562.72 15032.58             -26.89   17.0701    < 0.0001            True
+           Arch: 3-Call vs 1-Call Overhead                   cold | large | arm switchboard_3call_s3  switchboard_1call_s3 15032.58 16410.80               9.17   -2.9327      0.0044            True
+                      Arch: S3 vs /tmp I/O                   cold | large | arm switchboard_1call_s3 switchboard_1call_tmp 16410.80 13197.73             -19.58    7.3675    < 0.0001            True
+      Arch: Isolation vs Best Consolidated                   cold | large | arm            isolation switchboard_1call_tmp 20562.72 13197.73             -35.82   27.0213    < 0.0001            True
+           CPU: x86 vs ARM (Fleet Overall)             warm | large | isolation                  x86                   arm 15791.67 12833.08             -18.74   71.4325    < 0.0001            True
+           CPU: x86 vs ARM (Fleet Overall)  warm | large | switchboard_3call_s3                  x86                   arm 16150.92 12903.06             -20.11   71.1372    < 0.0001            True
+           CPU: x86 vs ARM (Fleet Overall)  warm | large | switchboard_1call_s3                  x86                   arm 15420.50 15236.08              -1.20   12.8055    < 0.0001            True
+           CPU: x86 vs ARM (Fleet Overall) warm | large | switchboard_1call_tmp                  x86                   arm  9255.46  7377.65             -20.29   36.2202    < 0.0001            True
+           CPU: x86 vs ARM (Fleet Overall)             cold | large | isolation                  x86                   arm 24261.70 20562.72             -15.25   16.5484    < 0.0001            True
+           CPU: x86 vs ARM (Fleet Overall)  cold | large | switchboard_3call_s3                  x86                   arm 18774.63 15032.58             -19.93   14.9833    < 0.0001            True
+           CPU: x86 vs ARM (Fleet Overall)  cold | large | switchboard_1call_s3                  x86                   arm 19372.09 16410.80             -15.29    6.8962    < 0.0001            True
+           CPU: x86 vs ARM (Fleet Overall) cold | large | switchboard_1call_tmp                  x86                   arm 15365.89 13197.73             -14.11   12.3820    < 0.0001            True
+CPU: Xeon 2.50GHz vs Specific Graviton Gen  cold | large | switchboard_1call_s3       Xeon @ 2.50GHz     Graviton2 (0xd0c) 19420.48 21053.24               8.41   -3.0650      0.0122            True
+CPU: Xeon 2.50GHz vs Specific Graviton Gen  cold | large | switchboard_1call_s3       Xeon @ 2.50GHz     Graviton3 (0xd40) 19420.48 16416.01             -15.47   12.7521    < 0.0001            True
+CPU: Xeon 2.50GHz vs Specific Graviton Gen  cold | large | switchboard_1call_s3       Xeon @ 2.50GHz     Graviton4 (0xd4f) 19420.48 12598.24             -35.13   31.7612    < 0.0001            True
+CPU: Xeon 2.50GHz vs Specific Graviton Gen cold | large | switchboard_1call_tmp       Xeon @ 2.50GHz     Graviton2 (0xd0c) 15257.40 15514.63               1.69   -3.2928      0.0377            True
+CPU: Xeon 2.50GHz vs Specific Graviton Gen cold | large | switchboard_1call_tmp       Xeon @ 2.50GHz     Graviton3 (0xd40) 15257.40 13348.22             -12.51   31.5643    < 0.0001            True
+CPU: Xeon 2.50GHz vs Specific Graviton Gen cold | large | switchboard_1call_tmp       Xeon @ 2.50GHz     Graviton4 (0xd4f) 15257.40 10649.90             -30.20   26.1136    < 0.0001            True
+                       State: Warm vs Cold              large | isolation | x86                 warm                  cold 15791.67 24261.70              53.64 -146.5673    < 0.0001            True
+                       State: Warm vs Cold              large | isolation | arm                 warm                  cold 12833.08 20562.72              60.23  -35.1567    < 0.0001            True
+                       State: Warm vs Cold   large | switchboard_3call_s3 | x86                 warm                  cold 16150.92 18774.63              16.24  -39.0094    < 0.0001            True
+                       State: Warm vs Cold   large | switchboard_3call_s3 | arm                 warm                  cold 12903.06 15032.58              16.50   -8.6985    < 0.0001            True
+                       State: Warm vs Cold   large | switchboard_1call_s3 | x86                 warm                  cold 15420.50 19372.09              25.63  -26.7759    < 0.0001            True
+                       State: Warm vs Cold   large | switchboard_1call_s3 | arm                 warm                  cold 15236.08 16410.80               7.71   -2.9112      0.0054            True
+                       State: Warm vs Cold  large | switchboard_1call_tmp | x86                 warm                  cold  9255.46 15365.89              66.02 -108.3439    < 0.0001            True
+                       State: Warm vs Cold  large | switchboard_1call_tmp | arm                 warm                  cold  7377.65 13197.73              78.89  -33.5080    < 0.0001            True
+
+--- 3. ARM64 & X86_64 HARDWARE HETEROGENEITY (COLD LARGE, 1-CALL MODES) ---
+                 arch cpu                cpu_gen  n_steps  mean_rtt_ms  cv_rtt_pct  mean_proc_ms  mean_steal
+ switchboard_1call_s3 arm      Graviton2 (0xd0c)        9     21053.24        7.21       3598.22       31.11
+ switchboard_1call_s3 arm      Graviton3 (0xd40)       30     16416.01        5.57       2589.67       18.67
+ switchboard_1call_s3 arm      Graviton4 (0xd4f)       11     12598.24        3.58       1993.18        3.64
+ switchboard_1call_s3 x86 Xeon (Unspecified GHz)        6     19017.24        0.31       2949.33       48.33
+ switchboard_1call_s3 x86         Xeon @ 2.50GHz       44     19420.48        5.68       3383.77      129.55
+switchboard_1call_tmp arm      Graviton2 (0xd0c)        4     15514.63        0.97       3596.50       17.50
+switchboard_1call_tmp arm      Graviton3 (0xd40)       40     13348.22        2.70       2619.43       10.75
+switchboard_1call_tmp arm      Graviton4 (0xd4f)        6     10649.90        4.03       2025.50        0.00
+switchboard_1call_tmp x86 Xeon (Unspecified GHz)        2     16759.44        1.21       2989.50       25.00
+switchboard_1call_tmp x86         Xeon @ 2.50GHz       46     15257.40        0.89       3396.74       63.48
+switchboard_1call_tmp x86         Xeon @ 2.90GHz        2     16467.47        0.11       3442.50       40.00

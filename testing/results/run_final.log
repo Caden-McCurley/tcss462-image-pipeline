@@ -1,0 +1,293 @@
+
+>>> Running isolation | x86 | warm | small (50 iterations)...
+  [10/50] last_rtt=1563.47ms billed=1331.0ms
+  [20/50] last_rtt=1595.95ms billed=1350.0ms
+  [30/50] last_rtt=1555.36ms billed=1336.0ms
+  [40/50] last_rtt=1559.51ms billed=1334.0ms
+  [50/50] last_rtt=1716.13ms billed=1482.0ms
+  Done in 82.5s: 50/50 ok, 50/50 strictly warm
+
+>>> Running isolation | x86 | warm | medium (50 iterations)...
+  [10/50] last_rtt=6822.8ms billed=6603.0ms
+  [20/50] last_rtt=6924.42ms billed=6677.0ms
+  [30/50] last_rtt=6867.45ms billed=6614.0ms
+  [40/50] last_rtt=6847.16ms billed=6613.0ms
+  [50/50] last_rtt=6919.36ms billed=6689.0ms
+  Done in 351.6s: 50/50 ok, 50/50 strictly warm
+
+>>> Running isolation | x86 | warm | large (50 iterations)...
+  [10/50] last_rtt=15714.13ms billed=15474.0ms
+  [20/50] last_rtt=15756.06ms billed=15530.0ms
+  [30/50] last_rtt=15711.84ms billed=15488.0ms
+  [40/50] last_rtt=15838.42ms billed=15620.0ms
+  [50/50] last_rtt=15712.67ms billed=15486.0ms
+  Done in 806.0s: 50/50 ok, 50/50 strictly warm
+
+>>> Running isolation | arm | warm | small (50 iterations)...
+  [10/50] last_rtt=1298.95ms billed=1079.0ms
+  [20/50] last_rtt=1324.84ms billed=1113.0ms
+  [30/50] last_rtt=1333.96ms billed=1114.0ms
+  [40/50] last_rtt=1327.28ms billed=1107.0ms
+  [50/50] last_rtt=1404.44ms billed=1182.0ms
+  Done in 74.9s: 50/50 ok, 50/50 strictly warm
+
+>>> Running isolation | arm | warm | medium (50 iterations)...
+  [10/50] last_rtt=5663.79ms billed=5444.0ms
+  [20/50] last_rtt=5801.74ms billed=5573.0ms
+  [30/50] last_rtt=5752.82ms billed=5526.0ms
+  [40/50] last_rtt=5733.41ms billed=5511.0ms
+  [50/50] last_rtt=5606.43ms billed=5396.0ms
+  Done in 288.4s: 50/50 ok, 50/50 strictly warm
+
+>>> Running isolation | arm | warm | large (50 iterations)...
+  [10/50] last_rtt=13279.56ms billed=13061.0ms
+  [20/50] last_rtt=12624.7ms billed=12395.0ms
+  [30/50] last_rtt=12809.44ms billed=12569.0ms
+  [40/50] last_rtt=12849.38ms billed=12638.0ms
+  [50/50] last_rtt=12698.78ms billed=12486.0ms
+  Done in 657.3s: 50/50 ok, 49/50 strictly warm
+
+>>> Running switchboard_3call_s3 | x86 | warm | small (50 iterations)...
+  [10/50] last_rtt=1656.22ms billed=1432.0ms
+  [20/50] last_rtt=1670.93ms billed=1421.0ms
+  [30/50] last_rtt=1645.65ms billed=1429.0ms
+  [40/50] last_rtt=1623.51ms billed=1407.0ms
+  [50/50] last_rtt=1692.08ms billed=1473.0ms
+  Done in 87.3s: 50/50 ok, 50/50 strictly warm
+
+>>> Running switchboard_3call_s3 | x86 | warm | medium (50 iterations)...
+  [10/50] last_rtt=6875.64ms billed=6659.0ms
+  [20/50] last_rtt=6938.12ms billed=6719.0ms
+  [30/50] last_rtt=6847.41ms billed=6619.0ms
+  [40/50] last_rtt=6952.38ms billed=6739.0ms
+  [50/50] last_rtt=6918.24ms billed=6701.0ms
+  Done in 352.7s: 50/50 ok, 50/50 strictly warm
+
+>>> Running switchboard_3call_s3 | x86 | warm | large (50 iterations)...
+  [10/50] last_rtt=15963.01ms billed=15730.0ms
+  [20/50] last_rtt=16083.33ms billed=15861.0ms
+  [30/50] last_rtt=16150.7ms billed=15922.0ms
+  [40/50] last_rtt=16090.24ms billed=15871.0ms
+  [50/50] last_rtt=16015.74ms billed=15781.0ms
+  Done in 824.1s: 50/50 ok, 50/50 strictly warm
+
+>>> Running switchboard_3call_s3 | arm | warm | small (50 iterations)...
+  [10/50] last_rtt=1278.53ms billed=1053.0ms
+  [20/50] last_rtt=1564.72ms billed=1339.0ms
+  [30/50] last_rtt=1263.19ms billed=1040.0ms
+  [40/50] last_rtt=1293.97ms billed=1082.0ms
+  [50/50] last_rtt=1311.42ms billed=1089.0ms
+  Done in 70.2s: 50/50 ok, 50/50 strictly warm
+
+>>> Running switchboard_3call_s3 | arm | warm | medium (50 iterations)...
+  [10/50] last_rtt=5523.86ms billed=5305.0ms
+  [20/50] last_rtt=5595.4ms billed=5373.0ms
+  [30/50] last_rtt=5756.38ms billed=5537.0ms
+  [40/50] last_rtt=5769.62ms billed=5554.0ms
+  [50/50] last_rtt=5618.92ms billed=5397.0ms
+  Done in 288.1s: 50/50 ok, 50/50 strictly warm
+
+>>> Running switchboard_3call_s3 | arm | warm | large (50 iterations)...
+  [10/50] last_rtt=12682.88ms billed=12455.0ms
+  [20/50] last_rtt=12692.21ms billed=12470.0ms
+  [30/50] last_rtt=13345.29ms billed=13122.0ms
+  [40/50] last_rtt=13137.24ms billed=12912.0ms
+  [50/50] last_rtt=12695.57ms billed=12465.0ms
+  Done in 658.5s: 50/50 ok, 50/50 strictly warm
+
+>>> Running switchboard_1call_s3 | x86 | warm | small (50 iterations)...
+  [10/50] last_rtt=1410.13ms billed=1337.0ms
+  [20/50] last_rtt=1405.4ms billed=1331.0ms
+  [30/50] last_rtt=1410.03ms billed=1333.0ms
+  [40/50] last_rtt=1396.94ms billed=1325.0ms
+  [50/50] last_rtt=1456.78ms billed=1382.0ms
+  Done in 75.3s: 50/50 ok, 50/50 strictly warm
+
+>>> Running switchboard_1call_s3 | x86 | warm | medium (50 iterations)...
+  [10/50] last_rtt=6533.09ms billed=6452.0ms
+  [20/50] last_rtt=6530.79ms billed=6457.0ms
+  [30/50] last_rtt=6510.59ms billed=6437.0ms
+  [40/50] last_rtt=6569.4ms billed=6493.0ms
+  [50/50] last_rtt=6522.47ms billed=6438.0ms
+  Done in 333.7s: 50/50 ok, 50/50 strictly warm
+
+>>> Running switchboard_1call_s3 | x86 | warm | large (50 iterations)...
+  [10/50] last_rtt=15351.53ms billed=15265.0ms
+  [20/50] last_rtt=15401.39ms billed=15330.0ms
+  [30/50] last_rtt=15492.14ms billed=15415.0ms
+  [40/50] last_rtt=15418.27ms billed=15339.0ms
+  [50/50] last_rtt=15361.25ms billed=15274.0ms
+  Done in 786.9s: 50/50 ok, 50/50 strictly warm
+
+>>> Running switchboard_1call_s3 | arm | warm | small (50 iterations)...
+  [10/50] last_rtt=1531.41ms billed=1453.0ms
+  [20/50] last_rtt=1517.63ms billed=1440.0ms
+  [30/50] last_rtt=1529.34ms billed=1454.0ms
+  [40/50] last_rtt=1533.23ms billed=1437.0ms
+  [50/50] last_rtt=1540.71ms billed=1458.0ms
+  Done in 80.6s: 50/50 ok, 50/50 strictly warm
+
+>>> Running switchboard_1call_s3 | arm | warm | medium (50 iterations)...
+  [10/50] last_rtt=6419.61ms billed=6349.0ms
+  [20/50] last_rtt=6444.52ms billed=6375.0ms
+  [30/50] last_rtt=6459.98ms billed=6390.0ms
+  [40/50] last_rtt=6504.94ms billed=6433.0ms
+  [50/50] last_rtt=6393.55ms billed=6320.0ms
+  Done in 330.5s: 50/50 ok, 50/50 strictly warm
+
+>>> Running switchboard_1call_s3 | arm | warm | large (50 iterations)...
+  [10/50] last_rtt=15381.79ms billed=15304.0ms
+  [20/50] last_rtt=15211.85ms billed=15113.0ms
+  [30/50] last_rtt=15225.18ms billed=15151.0ms
+  [40/50] last_rtt=15164.9ms billed=15079.0ms
+  [50/50] last_rtt=15224.38ms billed=15141.0ms
+  Done in 777.4s: 50/50 ok, 50/50 strictly warm
+
+>>> Running switchboard_1call_tmp | x86 | warm | small (50 iterations)...
+  [10/50] last_rtt=1252.06ms billed=1170.0ms
+  [20/50] last_rtt=1247.64ms billed=1177.0ms
+  [30/50] last_rtt=1246.0ms billed=1177.0ms
+  [40/50] last_rtt=1240.8ms billed=1171.0ms
+  [50/50] last_rtt=1257.42ms billed=1172.0ms
+  Done in 66.8s: 50/50 ok, 50/50 strictly warm
+
+>>> Running switchboard_1call_tmp | x86 | warm | medium (50 iterations)...
+  [10/50] last_rtt=3721.33ms billed=3638.0ms
+  [20/50] last_rtt=3723.51ms billed=3650.0ms
+  [30/50] last_rtt=3759.76ms billed=3689.0ms
+  [40/50] last_rtt=3712.13ms billed=3642.0ms
+  [50/50] last_rtt=3703.51ms billed=3631.0ms
+  Done in 191.5s: 50/50 ok, 50/50 strictly warm
+
+>>> Running switchboard_1call_tmp | x86 | warm | large (50 iterations)...
+  [10/50] last_rtt=9236.33ms billed=9162.0ms
+  [20/50] last_rtt=9225.75ms billed=9147.0ms
+  [30/50] last_rtt=9240.75ms billed=9167.0ms
+  [40/50] last_rtt=9284.19ms billed=9207.0ms
+  [50/50] last_rtt=7793.37ms billed=7718.0ms
+  Done in 466.9s: 44/50 ok, 50/50 strictly warm
+
+>>> Running switchboard_1call_tmp | arm | warm | small (50 iterations)...
+  [10/50] last_rtt=929.02ms billed=851.0ms
+  [20/50] last_rtt=937.63ms billed=867.0ms
+  [30/50] last_rtt=1001.71ms billed=929.0ms
+  [40/50] last_rtt=943.46ms billed=867.0ms
+  [50/50] last_rtt=1003.79ms billed=919.0ms
+  Done in 52.7s: 50/50 ok, 50/50 strictly warm
+
+>>> Running switchboard_1call_tmp | arm | warm | medium (50 iterations)...
+  [10/50] last_rtt=2852.84ms billed=2780.0ms
+  [20/50] last_rtt=3243.03ms billed=3154.0ms
+  [30/50] last_rtt=3249.88ms billed=3171.0ms
+  [40/50] last_rtt=2869.48ms billed=2794.0ms
+  [50/50] last_rtt=2855.88ms billed=2784.0ms
+  Done in 155.8s: 50/50 ok, 50/50 strictly warm
+
+>>> Running switchboard_1call_tmp | arm | warm | large (50 iterations)...
+  [10/50] last_rtt=7086.79ms billed=7008.0ms
+  [20/50] last_rtt=7733.45ms billed=7662.0ms
+  [30/50] last_rtt=7074.35ms billed=6997.0ms
+  [40/50] last_rtt=8072.36ms billed=7999.0ms
+  [50/50] last_rtt=6007.57ms billed=5926.0ms
+  Done in 373.2s: 44/50 ok, 50/50 strictly warm
+
+>>> Running isolation | x86 | cold | small (50 iterations)...
+  Forcing cold start on ['blur-x86', 'flip-x86', 'resize-x86']...
+  Done in 14.0s: 50/50 ok, avg_cold_steps=3.00
+
+>>> Running isolation | x86 | cold | medium (50 iterations)...
+  Forcing cold start on ['blur-x86', 'flip-x86', 'resize-x86']...
+  Done in 18.8s: 50/50 ok, avg_cold_steps=3.00
+
+>>> Running isolation | x86 | cold | large (50 iterations)...
+  Forcing cold start on ['blur-x86', 'flip-x86', 'resize-x86']...
+  Done in 28.3s: 50/50 ok, avg_cold_steps=3.00
+
+>>> Running isolation | arm | cold | small (50 iterations)...
+  Forcing cold start on ['blur-arm', 'flip-arm', 'resize-arm']...
+  Done in 12.2s: 50/50 ok, avg_cold_steps=2.96
+
+>>> Running isolation | arm | cold | medium (50 iterations)...
+  Forcing cold start on ['blur-arm', 'flip-arm', 'resize-arm']...
+  Done in 17.2s: 50/50 ok, avg_cold_steps=2.94
+
+>>> Running isolation | arm | cold | large (50 iterations)...
+  Forcing cold start on ['blur-arm', 'flip-arm', 'resize-arm']...
+  Done in 26.7s: 50/50 ok, avg_cold_steps=2.90
+
+>>> Running switchboard_3call_s3 | x86 | cold | small (50 iterations)...
+  Forcing cold start on ['switchboard-x86']...
+  Done in 6.5s: 50/50 ok, avg_cold_steps=1.00
+
+>>> Running switchboard_3call_s3 | x86 | cold | medium (50 iterations)...
+  Forcing cold start on ['switchboard-x86']...
+  Done in 12.3s: 50/50 ok, avg_cold_steps=1.00
+
+>>> Running switchboard_3call_s3 | x86 | cold | large (50 iterations)...
+  Forcing cold start on ['switchboard-x86']...
+  Done in 21.3s: 50/50 ok, avg_cold_steps=1.00
+
+>>> Running switchboard_3call_s3 | arm | cold | small (50 iterations)...
+  Forcing cold start on ['switchboard-arm']...
+  Done in 6.5s: 50/50 ok, avg_cold_steps=1.00
+
+>>> Running switchboard_3call_s3 | arm | cold | medium (50 iterations)...
+  Forcing cold start on ['switchboard-arm']...
+  Done in 11.7s: 50/50 ok, avg_cold_steps=1.00
+
+>>> Running switchboard_3call_s3 | arm | cold | large (50 iterations)...
+  Forcing cold start on ['switchboard-arm']...
+  Done in 20.5s: 50/50 ok, avg_cold_steps=1.00
+
+>>> Running switchboard_1call_s3 | x86 | cold | small (50 iterations)...
+  Forcing cold start on ['switchboard-x86']...
+  Done in 7.1s: 50/50 ok, avg_cold_steps=1.00
+
+>>> Running switchboard_1call_s3 | x86 | cold | medium (50 iterations)...
+  Forcing cold start on ['switchboard-x86']...
+  Done in 14.8s: 50/50 ok, avg_cold_steps=1.00
+
+>>> Running switchboard_1call_s3 | x86 | cold | large (50 iterations)...
+  Forcing cold start on ['switchboard-x86']...
+  Done in 23.9s: 50/50 ok, avg_cold_steps=1.00
+
+>>> Running switchboard_1call_s3 | arm | cold | small (50 iterations)...
+  Forcing cold start on ['switchboard-arm']...
+  Done in 6.3s: 50/50 ok, avg_cold_steps=1.00
+
+>>> Running switchboard_1call_s3 | arm | cold | medium (50 iterations)...
+  Forcing cold start on ['switchboard-arm']...
+  Done in 12.6s: 50/50 ok, avg_cold_steps=1.00
+
+>>> Running switchboard_1call_s3 | arm | cold | large (50 iterations)...
+  Forcing cold start on ['switchboard-arm']...
+  Done in 25.4s: 50/50 ok, avg_cold_steps=1.00
+
+>>> Running switchboard_1call_tmp | x86 | cold | small (50 iterations)...
+  Forcing cold start on ['switchboard-x86']...
+  Done in 6.3s: 50/50 ok, avg_cold_steps=1.00
+
+>>> Running switchboard_1call_tmp | x86 | cold | medium (50 iterations)...
+  Forcing cold start on ['switchboard-x86']...
+  Done in 10.7s: 50/50 ok, avg_cold_steps=1.00
+
+>>> Running switchboard_1call_tmp | x86 | cold | large (50 iterations)...
+  Forcing cold start on ['switchboard-x86']...
+  Done in 18.9s: 50/50 ok, avg_cold_steps=1.00
+
+>>> Running switchboard_1call_tmp | arm | cold | small (50 iterations)...
+  Forcing cold start on ['switchboard-arm']...
+  Done in 6.3s: 50/50 ok, avg_cold_steps=1.00
+
+>>> Running switchboard_1call_tmp | arm | cold | medium (50 iterations)...
+  Forcing cold start on ['switchboard-arm']...
+  Done in 10.1s: 50/50 ok, avg_cold_steps=1.00
+
+>>> Running switchboard_1call_tmp | arm | cold | large (50 iterations)...
+  Forcing cold start on ['switchboard-arm']...
+  Done in 17.4s: 50/50 ok, avg_cold_steps=1.00
+
+All requested benchmarks complete in 143.2 min.
+  Steps: testing/results/benchmark_steps_final.csv
+  Pipelines: testing/results/benchmark_pipelines_final.csv
+  Raw: testing/results/benchmark_raw_final.jsonl

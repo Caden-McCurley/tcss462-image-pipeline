@@ -1,0 +1,92 @@
+state,tier,arch,cpu,cpu_gen,n_steps,mean_rtt_ms,sd_rtt_ms,mean_proc_ms,mean_init_ms,mean_steal,cv_rtt_pct
+cold,large,isolation,arm,Graviton2 (0xd0c),18,8914.03,1965.84,1576.78,387.57,21.11,22.05
+cold,large,isolation,arm,Graviton3 (0xd40),92,6830.1,1666.59,869.22,319.77,10.0,24.4
+cold,large,isolation,arm,Graviton4 (0xd4f),25,5460.0,1162.73,603.8,225.62,0.4,21.3
+cold,large,isolation,x86,Xeon (Unspecified GHz),18,8886.25,1922.31,1163.56,326.39,30.56,21.63
+cold,large,isolation,x86,Xeon @ 2.50GHz,132,7978.28,1976.41,1141.19,346.45,73.79,24.77
+cold,large,switchboard_1call_s3,arm,Graviton2 (0xd0c),9,21053.24,1518.25,3598.22,381.64,31.11,7.21
+cold,large,switchboard_1call_s3,arm,Graviton3 (0xd40),30,16416.01,914.21,2589.67,325.22,18.67,5.57
+cold,large,switchboard_1call_s3,arm,Graviton4 (0xd4f),11,12598.24,450.96,1993.18,230.93,3.64,3.58
+cold,large,switchboard_1call_s3,x86,Xeon (Unspecified GHz),6,19017.24,59.65,2949.33,326.46,48.33,0.31
+cold,large,switchboard_1call_s3,x86,Xeon @ 2.50GHz,44,19420.48,1103.01,3383.77,352.74,129.55,5.68
+cold,large,switchboard_1call_tmp,arm,Graviton2 (0xd0c),4,15514.63,151.03,3596.5,383.48,17.5,0.97
+cold,large,switchboard_1call_tmp,arm,Graviton3 (0xd40),40,13348.22,361.05,2619.43,325.67,10.75,2.7
+cold,large,switchboard_1call_tmp,arm,Graviton4 (0xd4f),6,10649.9,429.41,2025.5,229.5,0.0,4.03
+cold,large,switchboard_1call_tmp,x86,Xeon (Unspecified GHz),2,16759.44,202.86,2989.5,327.45,25.0,1.21
+cold,large,switchboard_1call_tmp,x86,Xeon @ 2.50GHz,46,15257.4,135.58,3396.74,343.71,63.48,0.89
+cold,large,switchboard_1call_tmp,x86,Xeon @ 2.90GHz,2,16467.47,18.38,3442.5,324.4,40.0,0.11
+cold,large,switchboard_3call_s3,arm,Graviton2 (0xd0c),10,6509.72,3858.3,1426.2,156.23,18.0,59.27
+cold,large,switchboard_3call_s3,arm,Graviton3 (0xd40),87,5324.68,2823.91,878.06,107.63,10.92,53.03
+cold,large,switchboard_3call_s3,arm,Graviton4 (0xd4f),53,4212.91,2092.87,671.38,72.73,0.38,49.68
+cold,large,switchboard_3call_s3,x86,Xeon (Unspecified GHz),3,6428.02,4184.38,989.0,112.08,30.0,65.1
+cold,large,switchboard_3call_s3,x86,Xeon @ 2.50GHz,144,6272.54,3205.11,1134.53,117.53,72.29,51.1
+cold,large,switchboard_3call_s3,x86,Xeon @ 3.00GHz,3,5400.65,3422.47,966.0,105.46,10.0,63.37
+cold,medium,isolation,arm,Graviton2 (0xd0c),11,4621.69,700.7,246.64,383.34,10.0,15.16
+cold,medium,isolation,arm,Graviton3 (0xd40),95,4460.0,701.35,381.05,322.17,5.89,15.73
+cold,medium,isolation,arm,Graviton4 (0xd4f),35,3429.42,488.81,299.89,228.46,0.0,14.25
+cold,medium,isolation,x86,Xeon (Unspecified GHz),11,5487.53,885.74,485.91,327.24,12.73,16.14
+cold,medium,isolation,x86,Xeon @ 2.50GHz,137,4894.73,819.66,482.77,345.18,30.73,16.75
+cold,medium,isolation,x86,Xeon @ 3.00GHz,2,4445.08,44.77,114.5,318.31,15.0,1.01
+cold,medium,switchboard_1call_s3,arm,Graviton2 (0xd0c),3,10613.9,127.47,1412.67,394.2,10.0,1.2
+cold,medium,switchboard_1call_s3,arm,Graviton3 (0xd40),39,8524.25,624.68,1018.03,321.81,10.51,7.33
+cold,medium,switchboard_1call_s3,arm,Graviton4 (0xd4f),8,6490.3,127.19,804.0,228.61,0.0,1.96
+cold,medium,switchboard_1call_s3,x86,Xeon @ 2.50GHz,50,9896.39,745.36,1332.02,345.89,104.0,7.53
+cold,medium,switchboard_1call_tmp,arm,Graviton2 (0xd0c),9,8141.78,134.78,1422.56,385.69,10.0,1.66
+cold,medium,switchboard_1call_tmp,arm,Graviton3 (0xd40),31,6987.4,154.79,1032.13,322.92,7.42,2.22
+cold,medium,switchboard_1call_tmp,arm,Graviton4 (0xd4f),10,5412.61,181.98,791.3,228.83,0.0,3.36
+cold,medium,switchboard_1call_tmp,x86,Xeon (Unspecified GHz),3,8680.03,209.58,1242.0,314.01,13.33,2.41
+cold,medium,switchboard_1call_tmp,x86,Xeon @ 2.50GHz,47,7832.12,119.34,1342.98,348.64,74.68,1.52
+cold,medium,switchboard_3call_s3,arm,Graviton2 (0xd0c),11,3982.6,2211.54,625.64,180.4,12.73,55.53
+cold,medium,switchboard_3call_s3,arm,Graviton3 (0xd40),89,2746.17,1795.66,338.24,106.56,6.07,65.39
+cold,medium,switchboard_3call_s3,arm,Graviton4 (0xd4f),50,2180.06,1331.87,269.0,74.46,0.0,61.09
+cold,medium,switchboard_3call_s3,x86,Xeon (Unspecified GHz),6,3479.76,2515.03,427.83,108.99,18.33,72.28
+cold,medium,switchboard_3call_s3,x86,Xeon @ 2.50GHz,141,3216.24,1964.36,447.53,117.24,37.94,61.08
+cold,medium,switchboard_3call_s3,x86,Xeon @ 2.90GHz,3,3361.24,2672.88,476.0,100.11,3.33,79.52
+cold,small,isolation,arm,Graviton2 (0xd0c),17,3242.92,359.99,254.41,378.29,7.65,11.1
+cold,small,isolation,arm,Graviton3 (0xd40),85,2846.43,322.07,229.38,322.59,3.53,11.31
+cold,small,isolation,arm,Graviton4 (0xd4f),42,2134.29,251.59,192.93,229.53,0.24,11.79
+cold,small,isolation,x86,Xeon (Unspecified GHz),12,3642.03,515.1,285.33,324.55,13.33,14.14
+cold,small,isolation,x86,Xeon @ 2.50GHz,134,3149.93,508.23,291.28,345.03,26.34,16.13
+cold,small,isolation,x86,Xeon @ 2.90GHz,3,3591.36,689.43,317.67,313.82,26.67,19.2
+cold,small,isolation,x86,Xeon @ 3.00GHz,1,3515.96,,612.0,311.65,0.0,
+cold,small,switchboard_1call_s3,arm,Graviton2 (0xd0c),4,4389.84,85.08,862.5,396.68,12.5,1.94
+cold,small,switchboard_1call_s3,arm,Graviton3 (0xd40),33,3672.65,191.05,605.06,321.18,5.45,5.2
+cold,small,switchboard_1call_s3,arm,Graviton4 (0xd4f),13,2820.48,201.63,495.38,225.13,0.0,7.15
+cold,small,switchboard_1call_s3,x86,Xeon (Unspecified GHz),3,4547.38,60.03,769.0,332.5,16.67,1.32
+cold,small,switchboard_1call_s3,x86,Xeon @ 2.50GHz,47,4095.55,256.23,799.87,344.63,58.94,6.26
+cold,small,switchboard_1call_tmp,arm,Graviton2 (0xd0c),7,4264.17,142.51,859.14,374.74,8.57,3.34
+cold,small,switchboard_1call_tmp,arm,Graviton3 (0xd40),35,3550.08,97.94,620.86,320.38,4.86,2.76
+cold,small,switchboard_1call_tmp,arm,Graviton4 (0xd4f),8,2715.02,33.91,485.75,228.9,0.0,1.25
+cold,small,switchboard_1call_tmp,x86,Xeon (Unspecified GHz),2,4461.62,60.49,757.5,332.76,25.0,1.36
+cold,small,switchboard_1call_tmp,x86,Xeon @ 2.50GHz,47,3966.97,141.04,791.49,352.02,50.21,3.56
+cold,small,switchboard_1call_tmp,x86,Xeon @ 2.90GHz,1,4428.99,,869.0,296.6,20.0,
+cold,small,switchboard_3call_s3,arm,Graviton2 (0xd0c),6,2715.99,1803.67,526.83,256.91,18.33,66.41
+cold,small,switchboard_3call_s3,arm,Graviton3 (0xd40),102,1228.15,1385.91,191.3,102.91,2.94,112.85
+cold,small,switchboard_3call_s3,arm,Graviton4 (0xd4f),42,983.84,1034.83,163.4,74.94,0.0,105.18
+cold,small,switchboard_3call_s3,x86,Xeon (Unspecified GHz),18,1745.31,1853.5,298.61,126.83,9.44,106.2
+cold,small,switchboard_3call_s3,x86,Xeon @ 2.50GHz,130,1385.0,1521.5,253.64,115.9,21.15,109.86
+cold,small,switchboard_3call_s3,x86,Xeon @ 2.90GHz,2,2162.24,2588.16,427.0,157.93,20.0,119.7
+warm,large,isolation,arm,Graviton3 (0xd40),147,4277.69,1479.02,763.69,0.0,4.69,34.58
+warm,large,isolation,x86,Xeon @ 2.50GHz,150,5263.89,1917.9,1043.84,0.0,18.47,36.44
+warm,large,switchboard_1call_s3,arm,Graviton2 (0xd0c),50,15236.08,83.14,3278.26,0.0,10.2,0.55
+warm,large,switchboard_1call_s3,x86,Xeon @ 2.50GHz,50,15420.5,58.81,3063.7,0.0,24.0,0.38
+warm,large,switchboard_1call_tmp,arm,Graviton3 (0xd40),44,7377.65,342.01,2291.43,0.0,5.45,4.64
+warm,large,switchboard_1call_tmp,x86,Xeon @ 2.50GHz,44,9255.46,35.94,3240.98,0.0,15.23,0.39
+warm,large,switchboard_3call_s3,arm,Graviton3 (0xd40),150,4301.02,1507.87,760.39,0.0,3.87,35.06
+warm,large,switchboard_3call_s3,x86,Xeon @ 2.50GHz,150,5383.64,2009.13,1071.9,0.0,69.93,37.32
+warm,medium,isolation,arm,Graviton3 (0xd40),150,1881.44,586.07,279.76,0.0,1.27,31.15
+warm,medium,isolation,x86,Xeon @ 2.50GHz,150,2293.57,749.64,389.66,0.0,9.07,32.68
+warm,medium,switchboard_1call_s3,arm,Graviton2 (0xd0c),50,6472.43,57.58,1280.6,0.0,2.8,0.89
+warm,medium,switchboard_1call_s3,x86,Xeon @ 2.50GHz,50,6533.3,34.09,1193.64,0.0,14.8,0.52
+warm,medium,switchboard_1call_tmp,arm,Graviton3 (0xd40),50,3021.86,179.21,823.38,0.0,1.6,5.93
+warm,medium,switchboard_1call_tmp,x86,Xeon @ 2.50GHz,50,3717.64,16.32,1189.28,0.0,5.0,0.44
+warm,medium,switchboard_3call_s3,arm,Graviton3 (0xd40),150,1880.09,598.31,293.75,0.0,1.73,31.82
+warm,medium,switchboard_3call_s3,x86,Xeon @ 2.50GHz,150,2300.26,781.89,419.38,0.0,17.8,33.99
+warm,small,isolation,arm,Graviton3 (0xd40),150,439.16,232.03,175.56,0.0,0.33,52.83
+warm,small,isolation,x86,Xeon @ 2.50GHz,150,534.58,321.09,236.61,0.0,1.27,60.06
+warm,small,switchboard_1call_s3,arm,Graviton2 (0xd0c),50,1517.74,18.65,750.7,0.0,0.6,1.23
+warm,small,switchboard_1call_s3,x86,Xeon @ 2.50GHz,50,1418.42,15.09,698.32,0.0,1.6,1.06
+warm,small,switchboard_1call_tmp,arm,Graviton3 (0xd40),50,973.63,32.61,508.3,0.0,0.4,3.35
+warm,small,switchboard_1call_tmp,x86,Xeon @ 2.50GHz,50,1252.4,11.38,720.56,0.0,1.6,0.91
+warm,small,switchboard_3call_s3,arm,Graviton3 (0xd40),150,439.44,237.46,173.77,0.0,0.47,54.04
+warm,small,switchboard_3call_s3,x86,Xeon @ 2.50GHz,150,550.79,341.46,247.64,0.0,4.67,61.99

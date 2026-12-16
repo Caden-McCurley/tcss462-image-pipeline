@@ -1,0 +1,154 @@
+direction: down
+
+vars: {
+  d2-config: {
+    pad: 24
+    theme: 200
+  }
+}
+
+style.fill: transparent
+
+classes: {
+  lane: {
+    style.fill: "#121726"
+    style.stroke: "#3B476B"
+    style.stroke-width: 1.5
+    style.border-radius: 10
+    style.font-size: 16
+    style.font-color: "#F8FAFC"
+    style.bold: true
+  }
+  client: {
+    style.fill: "#172E4F"
+    style.stroke: "#38BDF8"
+    style.stroke-width: 1.5
+    style.border-radius: 6
+    style.font-color: "#F8FAFC"
+  }
+  lambda: {
+    style.fill: "#2A1F4D"
+    style.stroke: "#A78BFA"
+    style.stroke-width: 1.5
+    style.border-radius: 6
+    style.font-color: "#F8FAFC"
+  }
+  s3: {
+    shape: cylinder
+    style.fill: "#10322E"
+    style.stroke: "#34D399"
+    style.stroke-width: 1.5
+    style.font-color: "#F8FAFC"
+  }
+  tmp: {
+    shape: cylinder
+    style.fill: "#3B1E4A"
+    style.stroke: "#E879F9"
+    style.stroke-width: 1.5
+    style.font-color: "#F8FAFC"
+  }
+  card: {
+    style.fill: "#1C2338"
+    style.stroke: "#3B476B"
+    style.stroke-width: 1.2
+    style.border-radius: 6
+    style.font-color: "#F1F5F9"
+  }
+  edge: {
+    style.stroke: "#CBD5E1"
+    style.stroke-width: 1.5
+    style.font-color: "#F8FAFC"
+  }
+}
+
+matrix: "Experimental Matrix (48 Configs x 50 Runs = 2,400 Pipelines)" {
+  style.fill: "#121726"
+  style.stroke: "#475569"
+  style.stroke-width: 1.5
+  style.border-radius: 10
+  style.font-color: "#F8FAFC"
+  style.bold: true
+
+  grid-columns: 4
+  grid-gap: 14
+
+  d1: "Images (S3 us-east-2)\nSmall: 0.44 MiB JPG\nMedium: 5.56 MiB PNG\nLarge: 12.95 MiB PNG" {
+    class: card
+  }
+  d2: "Runtime & Hardware\nJava 17, 2048 MB RAM\nx86_64 (Xeon)\nARM64 (Graviton 2/3/4)" {
+    class: card
+  }
+  d3: "Execution States\nWarm: 50 sequential\nCold: env CACHE_BUST\n+ 50-wide burst" {
+    class: card
+  }
+  d4: "Telemetry Captured\nClient RTT + SAAF v0.8\nAWS Billed / Init / Mem\nCPU part & steal time" {
+    class: card
+  }
+}
+
+modes: "Four Deployment Architectures Compared" {
+  style.fill: transparent
+  style.stroke: transparent
+  style.font-color: "#F8FAFC"
+  grid-columns: 2
+  grid-gap: 18
+
+  m1: "1. Full Isolation (3 Lambdas, 3 Calls, 6 S3 Transfers)" {
+    class: lane
+    direction: right
+    c: "Client" { class: client }
+    b: "blur-{cpu}\n(Cold #1)" { class: lambda }
+    s1: "S3" { class: s3 }
+    f: "flip-{cpu}\n(Cold #2)" { class: lambda }
+    s2: "S3" { class: s3 }
+    r: "resize-{cpu}\n(Cold #3)" { class: lambda }
+
+    c -> b: "Call 1" { class: edge }
+    b -> s1: "PUT" { class: edge }
+    s1 -> f: "GET" { class: edge }
+    c -> f: "Call 2" { class: edge }
+    f -> s2: "PUT" { class: edge }
+    s2 -> r: "GET" { class: edge }
+    c -> r: "Call 3" { class: edge }
+  }
+
+  m2: "2. Switchboard 3-Call (1 Lambda, 3 Calls, 6 S3 Transfers)" {
+    class: lane
+    direction: right
+    c: "Client" { class: client }
+    sb: "switchboard-{cpu}\n1 Cold Start\nSteps 2-3 Reuse Warm" { class: lambda }
+    s3: "S3 Bucket\n(6 Transfers)" { class: s3 }
+
+    c -> sb: "3 Sequential Calls\n(blur, flip, resize)" { class: edge }
+    sb <-> s3: "Read & Write\nEach Step" { class: edge }
+  }
+
+  m3: "3. Consolidated 1-Call S3 (1 Lambda, 1 Call, 6 S3 Transfers)" {
+    class: lane
+    direction: right
+    c: "Client" { class: client }
+    sb: "switchboard-{cpu}\n1 Cold Start\nLoops blur->flip->resize" { class: lambda }
+    s3: "S3 Bucket\n(6 Transfers)" { class: s3 }
+
+    c -> sb: "1 Call\n(operations list)" { class: edge }
+    sb <-> s3: "Read & Write\nEach Step" { class: edge }
+  }
+
+  m4: "4. Consolidated 1-Call /tmp (1 Lambda, 1 Call, 1-2 S3 Transfers)" {
+    class: lane
+    direction: right
+    c: "Client" { class: client }
+    sb: "switchboard-{cpu}\n1 Cold Start\nLoops blur->flip->resize" { class: lambda }
+    tmp: "Local /tmp\n(512 MB Ephemeral)" { class: tmp }
+    s3: "S3 Bucket\n(Input + Final)" { class: s3 }
+
+    c -> sb: "1 Call" { class: edge }
+    sb <-> tmp: "Intermediate\nCache Hits" { class: edge }
+    sb <-> s3: "Final PUT\n(+ Cold GET)" { class: edge }
+  }
+}
+
+matrix -> modes: {
+  style.stroke-width: 0
+  style.opacity: 0
+}
